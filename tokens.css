@@ -1,0 +1,35 @@
+/* teachers.geolab.edu.ge — redesign tokens
+   Colors are the site's current palette; style follows the "Multispecies Buildings" look:
+   paper ground, hairlines, serif headings, no rounded corners, no shadows. */
+
+:root {
+  /* color — taken from the live site */
+  --paper:        #FAF9F6; /* page background */
+  --paper-2:      #F2F0EA; /* card covers, "about" band */
+  --ink:          #1A1A17; /* main text, strong rules */
+  --ink-soft:     #4A4740; /* secondary text; use this (not --muted) on --paper-2 */
+  --muted:        #767065; /* meta text on --paper only (4.6:1). Fails on --paper-2 */
+  --line:         #E6E3DB; /* hairlines, borders */
+  --accent:       #6A48DF; /* text-safe version of the site purple (5.5:1 on paper) */
+  --accent-site:  #7757E9; /* original brand purple — logo / large shapes only */
+  --accent-tint:  #F3F0FE; /* hover + selected background */
+  --accent-soft:  #C4B5FA; /* optional decorative */
+
+  /* type */
+  --serif: "Noto Serif Georgian", Georgia, serif;   /* headings, titles, body prose */
+  --sans:  "Noto Sans Georgian", system-ui, sans-serif; /* nav, meta, labels, buttons */
+
+  --fs-hero: clamp(2.4rem, 5vw, 3.75rem); /* 60px desktop, line-height 1.1, weight 400 */
+  --fs-h2:   1.875rem;  /* 30px */
+  --fs-lead: 1.3125rem; /* 21px, accent color */
+  --fs-body: 1.0625rem; /* 17px, line-height 1.75 */
+  --fs-card: 1.1875rem; /* 19px card title, line-height 1.4 */
+  --fs-meta: 0.875rem;  /* 14px */
+  --fs-label: 0.75rem;  /* 12px, letter-spacing .04–.06em */
+
+  /* layout */
+  --container: 1200px;
+  --gutter: 32px;
+  --radius: 0;          /* no rounded corners anywhere */
+  --cover-h: 172px;     /* card cover height */
+}
