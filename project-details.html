@@ -4,532 +4,504 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>პროექტის დეტალები</title>
+<meta name="description" content="ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები, ქვიზები და ვირტუალური ლაბორატორიები, რომლებიც მასწავლებლებმა ჯეოლაბის ვორქშოპზე შექმნეს.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="მასწავლებლების ციფრული რესურსები">
+<meta property="og:locale" content="ka_GE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://teachers.geolab.edu.ge/project-details">
+<meta property="og:title" content="პროექტის დეტალები — მასწავლებლების ციფრული რესურსები">
+<meta property="og:description" content="ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები, ქვიზები და ვირტუალური ლაბორატორიები, რომლებიც მასწავლებლებმა ჯეოლაბის ვორქშოპზე შექმნეს.">
+<meta property="og:image" content="https://teachers.geolab.edu.ge/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="მასწავლებლების ციფრული რესურსები — ვორქშოპი „ხელოვნური ინტელექტის გამოყენების ხელოვნება“. 36 პროექტი, 29 მასწავლებელი.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="პროექტის დეტალები — მასწავლებლების ციფრული რესურსები">
+<meta name="twitter:description" content="ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები, ქვიზები და ვირტუალური ლაბორატორიები, რომლებიც მასწავლებლებმა ჯეოლაბის ვორქშოპზე შექმნეს.">
+<meta name="twitter:image" content="https://teachers.geolab.edu.ge/og-image.png">
+
+<link rel="canonical" href="https://teachers.geolab.edu.ge/project-details">
+<link rel="alternate" hreflang="ka" href="https://teachers.geolab.edu.ge/project-details">
+<link rel="alternate" hreflang="en" href="https://teachers.geolab.edu.ge/en/project-details">
+<link rel="alternate" hreflang="x-default" href="https://teachers.geolab.edu.ge/project-details">
+
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;500;600&family=Noto+Sans+Georgian:wght@400;500&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;500&family=Noto+Sans+Georgian:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
 <style>
-  :root{
-    --bg: #ffffff;
-    --ink: #1a1a17;
-    --muted: #767065;
-    --hairline: #e6e3db;
-    --box-bg: #faf9f6;
-    --accent: #33473a;
-    --accent-soft: #eef1ec;
-    --purple: #7757E9;
-    --purple-soft: #f3f0fe;
-    --purple-mid: #c4b5fa;
-  }
-
-  *{ box-sizing: border-box; margin: 0; padding: 0; }
+  *{ box-sizing: border-box; }
   html{ scroll-behavior: smooth; }
-
+  html, body{ margin: 0; }
   body{
-    background: var(--bg);
+    background: var(--paper);
     color: var(--ink);
-    font-family: "Noto Sans Georgian", sans-serif;
+    font-family: var(--serif);
+    font-size: var(--fs-body);
+    line-height: 1.7;
     -webkit-font-smoothing: antialiased;
-    position: relative;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
   }
+  a{ color: inherit; text-decoration: none; }
+  :focus-visible{ outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap{ max-width: var(--container); margin: 0 auto; padding-inline: var(--gutter); width: 100%; }
 
-  /* ---- wave background ---- */
-  body::before{
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: 0;
-    pointer-events: none;
-    opacity: 0.45;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='200'%3E%3Cpath d='M0 100 C150 60,300 140,450 100 S750 60,900 100' stroke='%237757E9' stroke-width='1' fill='none' opacity='0.18'/%3E%3Cpath d='M0 130 C150 90,300 170,450 130 S750 90,900 130' stroke='%237757E9' stroke-width='0.8' fill='none' opacity='0.12'/%3E%3Cpath d='M0 70 C150 30,300 110,450 70 S750 30,900 70' stroke='%237757E9' stroke-width='0.8' fill='none' opacity='0.12'/%3E%3Cpath d='M0 160 C150 120,300 200,450 160 S750 120,900 160' stroke='%237757E9' stroke-width='0.6' fill='none' opacity='0.08'/%3E%3Cpath d='M0 40 C150 0,300 80,450 40 S750 0,900 40' stroke='%237757E9' stroke-width='0.6' fill='none' opacity='0.08'/%3E%3C/svg%3E");
-    background-repeat: repeat;
-    background-size: 900px 200px;
-  }
-
-  body > *{ position: relative; z-index: 1; }
-
-  a{ color: inherit; }
-
-  .wrap{
-    max-width: 1080px;
-    margin: 0 auto;
-    padding: 0 32px;
-    width: 100%;
-  }
-
-  /* ---------- header ---------- */
-
-  header{
+  /* ---------- top bar ---------- */
+  .bar{
     position: sticky;
     top: 0;
-    background: rgba(255,255,255,0.94);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--hairline);
     z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
   }
-
-  .header-row{
+  .bar .wrap{
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    padding: 18px 0;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-block: 14px;
   }
-
-  .site-name{
+  .brand{
     display: flex;
     align-items: center;
-    gap: 10px;
-    font-family: "Noto Serif Georgian", serif;
+    gap: 12px;
+    margin-right: auto;
     font-size: 16px;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    text-decoration: none;
+    font-weight: 400;
+    min-width: 0;
   }
-
   .logo-mark{
-    width: 28px;
-    height: 28px;
-    object-fit: contain;
+    height: 22px;
+    width: auto;
+    display: block;
     flex-shrink: 0;
   }
-
-  .back-btn{
+  .bar nav{
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+  }
+  .bar nav a{
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    font-size: 14px;
-    text-decoration: none;
-    color: var(--purple);
-    padding: 8px 16px;
-    border-radius: 8px;
-    border: 1px solid var(--purple-mid);
-    background: var(--purple-soft);
-    transition: all 0.25s ease;
-    font-weight: 500;
+    min-height: 44px;
+    padding: 10px 12px;
+    color: var(--ink-soft);
+    transition: background 0.15s ease, color 0.15s ease;
   }
-
-  .back-btn:hover{
-    background: var(--purple);
-    color: #fff;
-    border-color: var(--purple);
-    transform: translateX(-3px);
+  .bar nav a:hover{
+    background: var(--paper-2);
+    color: var(--ink);
   }
-
-  .back-btn svg{
-    width: 16px;
-    height: 16px;
-    transition: transform 0.25s ease;
-  }
-
-  .back-btn:hover svg{
-    transform: translateX(-3px);
+  .bar nav a[aria-current="true"]{
+    color: var(--accent);
   }
 
   /* ---------- main content ---------- */
-
   .detail-content{
     flex: 1;
-    padding: 48px 0 80px;
+    padding-block: 40px 88px;
+  }
+
+  .crumb-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 24px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+  }
+  .back-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 0;
+    color: var(--accent);
+  }
+  .back-link span{
+    border-bottom: 1px solid transparent;
+    padding-bottom: 1px;
+    transition: border-color 0.15s ease;
+  }
+  .back-link:hover span{
+    border-bottom-color: currentColor;
+  }
+  .detail-num{
+    font-size: var(--fs-label);
+    letter-spacing: .06em;
+    color: var(--muted);
   }
 
   .detail-layout{
     display: grid;
-    grid-template-columns: 380px 1fr;
-    gap: 48px;
+    grid-template-columns: 380px minmax(0, 1fr);
+    gap: 56px;
     align-items: start;
   }
 
-  /* -- left column -- */
+  /* ---------- left column (visual preserved) ---------- */
   .detail-left{
     position: sticky;
-    top: 100px;
+    top: 88px;
   }
-
   .detail-image-wrap{
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid var(--hairline);
-    background: var(--box-bg);
+    background: var(--paper-2);
+    border: 1px solid var(--line);
     aspect-ratio: 1 / 1;
-    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    overflow: hidden;
   }
-
-  .detail-image-wrap:hover{
-    border-color: var(--purple-mid);
-    box-shadow: 0 12px 40px rgba(119, 87, 233, 0.15);
-  }
-
   .detail-image-wrap img{
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.4s ease;
   }
-
-  .detail-image-wrap:hover img{
-    transform: scale(1.03);
-  }
-
   .detail-image-wrap.empty{
     display: flex;
     align-items: center;
     justify-content: center;
-  }
-
-  .detail-image-wrap.empty::before{
-    content: "";
-    font-size: 48px;
-    opacity: 0.4;
-  }
-
-
-
-  .location-region{
-    font-size: 13px;
-    color: var(--muted);
-  }
-
-  .location-school{
-    font-size: 13px;
-    color: var(--muted);
+    color: var(--ink-soft);
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
   }
 
   .open-project-btn{
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
     width: 100%;
+    min-height: 48px;
     margin-top: 16px;
-    padding: 14px 24px;
-    background: var(--purple);
-    color: #fff;
-    border: none;
-    border-radius: 10px;
-    font-family: "Noto Sans Georgian", sans-serif;
-    font-size: 15px;
+    padding: 12px 20px;
+    background: var(--accent);
+    color: #ffffff;
+    border: 1px solid var(--accent);
+    border-radius: var(--radius);
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
     font-weight: 500;
-    text-decoration: none;
     cursor: pointer;
-    transition: all 0.3s ease;
-    position: relative;
-    overflow: hidden;
+    transition: background 0.15s ease, color 0.15s ease;
   }
-
-  .open-project-btn::before{
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(135deg, rgba(255,255,255,0.15), transparent);
-    opacity: 0;
-    transition: opacity 0.3s ease;
-  }
-
   .open-project-btn:hover{
-    transform: translateY(-2px);
-    box-shadow: 0 8px 28px rgba(119, 87, 233, 0.35);
+    background: var(--accent-tint);
+    color: var(--accent);
   }
-
-  .open-project-btn:hover::before{
-    opacity: 1;
-  }
-
-  .open-project-btn svg{
-    width: 18px;
-    height: 18px;
-    transition: transform 0.3s ease;
-  }
-
-  .open-project-btn:hover svg{
-    transform: translateX(4px);
-  }
-
-  /* -- right column -- */
-  .detail-right{}
-
-  .detail-name{
-    font-family: "Noto Serif Georgian", serif;
-    font-size: 28px;
-    font-weight: 600;
-    color: var(--ink);
-    margin-bottom: 6px;
-  }
-
-  .detail-title{
-    font-size: 17px;
-    color: var(--purple);
-    font-weight: 500;
-    line-height: 1.6;
-    margin-bottom: 12px;
-  }
-
-  .location-info{
-    margin-top: 14px;
-    margin-bottom: 32px;
-    padding-bottom: 24px;
-    border-bottom: 1px solid var(--hairline);
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  /* metadata grid */
-  .meta-grid{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-    margin-bottom: 36px;
-  }
-
-  .meta-card{
-    background: transparent;
-    border: 1px solid rgba(119, 87, 233, 0.12);
-    border-radius: 10px;
-    padding: 18px 20px;
-    transition: all 0.3s ease;
-  }
-
-  .meta-card:hover{
-    border-color: var(--purple-mid);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(119, 87, 233, 0.1);
-  }
-
-  .meta-card.full-width{
-    grid-column: 1 / -1;
-  }
-
-  .meta-label{
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--purple);
-    font-weight: 600;
-    margin-bottom: 8px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-
-  .meta-label .icon{
-    font-size: 14px;
-  }
-
-  .meta-value{
-    font-size: 14.5px;
-    color: var(--ink);
-    line-height: 1.7;
-  }
-
-  /* description section */
-  .description-section{
-    background: transparent;
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-    padding: 28px 32px;
-    transition: border-color 0.3s ease;
-  }
-
-  .description-section:hover{
-    border-color: var(--purple-mid);
-  }
-
-  .description-heading{
-    font-family: "Noto Serif Georgian", serif;
-    font-size: 18px;
-    font-weight: 600;
-    color: var(--purple);
-    margin-bottom: 16px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .description-text{
-    font-size: 15px;
-    line-height: 1.9;
-    color: #3a3837;
-  }
-
-  /* ---------- footer ---------- */
-
-  footer{
-    border-top: 1px solid var(--hairline);
-    padding: 28px 0;
-    background: #fafaf8;
-    margin-top: auto;
-  }
-
-  .footer-row{
-    display: flex;
-    justify-content: space-between;
+  .app-lang-note{
+    margin: 10px 0 0;
+    font-family: var(--sans);
     font-size: 13px;
     color: var(--muted);
-    flex-wrap: wrap;
-    gap: 8px;
+  }
+
+  /* ---------- right column ---------- */
+  .detail-type{
+    font-family: var(--sans);
+    font-size: var(--fs-label);
+    letter-spacing: .04em;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  .detail-name{
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+    line-height: 1.18;
+    color: var(--ink);
+  }
+  .detail-title{
+    margin: 14px 0 0;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: var(--fs-lead);
+    line-height: 1.45;
+    color: var(--accent);
+    max-width: 44ch;
+    overflow-wrap: break-word;
+  }
+
+  .detail-facts{
+    margin: 36px 0 0;
+    border-top: 1px solid var(--line);
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+  }
+  .detail-facts div{
+    display: grid;
+    grid-template-columns: minmax(150px, 210px) minmax(0, 1fr);
+    gap: 8px 24px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .detail-facts dt{
+    color: var(--muted);
+  }
+  .detail-facts dd{
+    margin: 0;
+    color: var(--ink);
+    line-height: 1.6;
+    overflow-wrap: break-word;
+  }
+
+  .description-section{
+    margin-top: 44px;
+    border-top: 1px solid var(--ink);
+    padding-top: 18px;
+  }
+  .description-heading{
+    margin: 0 0 18px;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: var(--fs-h2);
+    color: var(--ink);
+  }
+  .description-text{
+    font-family: var(--serif);
+    font-size: var(--fs-body);
+    line-height: 1.75;
+    color: var(--ink-soft);
+    max-width: 64ch;
+    overflow-wrap: break-word;
   }
 
   /* ---------- not found ---------- */
   .not-found{
-    text-align: center;
-    padding: 120px 0;
+    border-top: 1px solid var(--ink);
+    padding-top: 32px;
+    max-width: 56ch;
   }
-
-  .not-found h2{
-    font-family: "Noto Serif Georgian", serif;
-    font-size: 24px;
-    color: var(--purple);
-    margin-bottom: 16px;
+  .not-found h1{
+    margin: 0 0 14px;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: var(--fs-h2);
+    color: var(--ink);
   }
-
   .not-found p{
+    margin: 0 0 28px;
+    color: var(--ink-soft);
+  }
+  .not-found-btn{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid var(--accent);
+    background: var(--accent-tint);
+    color: var(--accent);
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+  }
+  .not-found-btn:hover{
+    background: var(--accent);
+    color: #ffffff;
+  }
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top: auto;
+    border-top: 1px solid var(--line);
+  }
+  footer .wrap{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-block: 28px 40px;
+    font-family: var(--sans);
+    font-size: 13px;
     color: var(--muted);
-    font-size: 15px;
-    margin-bottom: 28px;
   }
-
-  /* ---------- fade-in animation ---------- */
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  .animate-in{
-    animation: fadeInUp 0.5s ease forwards;
-    opacity: 0;
-  }
-
-  .animate-in:nth-child(1){ animation-delay: 0.05s; }
-  .animate-in:nth-child(2){ animation-delay: 0.12s; }
-  .animate-in:nth-child(3){ animation-delay: 0.19s; }
-  .animate-in:nth-child(4){ animation-delay: 0.26s; }
 
   /* ---------- responsive ---------- */
   @media (max-width: 860px){
     .detail-layout{
       grid-template-columns: 1fr;
-      gap: 32px;
+      gap: 36px;
     }
     .detail-left{
       position: static;
       max-width: 420px;
     }
-    .detail-image-wrap{
-      aspect-ratio: 4/3;
+  }
+
+  @media (max-width: 640px){
+    .detail-facts div{
+      grid-template-columns: 1fr;
+      gap: 4px;
     }
   }
 
-  @media (max-width: 600px){
-    .meta-grid{
-      grid-template-columns: 1fr;
-    }
-    .wrap{ padding: 0 20px; }
-    .detail-name{ font-size: 22px; }
-    .description-section{ padding: 20px; }
+  @media (max-width: 480px){
+    .wrap{ padding-inline: 20px; }
+    .detail-content{ padding-block: 28px 64px; }
+    .crumb-row{ margin-bottom: 28px; padding-bottom: 16px; }
   }
 
   @media (prefers-reduced-motion: reduce){
     html{ scroll-behavior: auto; }
-    *{ transition: none !important; animation: none !important; }
+    *{ transition: none !important; }
   }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap header-row">
-    <a href="index.html" class="site-name"><img src="logo.png" alt="ლოგო" class="logo-mark">მასწავლებლების ციფრული რესურსები</a>
-
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="logo.png" alt="" class="logo-mark">
+      <span>მასწავლებლების ციფრული რესურსები</span>
+    </a>
+    <nav aria-label="ძირითადი ნავიგაცია">
+      <a href="index.html#projects" aria-current="true">პროექტები</a>
+      <a href="index.html#about">პროექტის შესახებ</a>
+      <a class="lang-switch" id="lang-switch" href="en/project-details.html" hreflang="en" lang="en" aria-label="ენის შეცვლა">EN</a>
+    </nav>
   </div>
 </header>
 
 <main class="detail-content">
-  <div class="wrap" id="detail-container">
-    <!-- Content dynamically injected by JS -->
-  </div>
+  <div class="wrap" id="detail-container"></div>
 </main>
 
 <footer>
-  <div class="wrap footer-row">
-    <span>მასწავლებლების ციფრული რესურსები</span>
-    <span>&copy; 2026</span>
+  <div class="wrap">
+    <span>მასწავლებლების ციფრული რესურსები © 2026</span>
+    <span>ჯეოლაბი</span>
   </div>
 </footer>
 
 <script src="projects-data.js"></script>
 <script>
+  const I18N = {"lang":"ka","otherLang":"en","base":"","homeHref":"index.html","backHref":"index.html#projects","switchBaseHref":"en/project-details.html","canonicalBase":"https://teachers.geolab.edu.ge/project-details","strings":{"type.assistant":"ასისტენტი","type.lab":"ვირტუალური ლაბორატორია","type.quiz":"ქვიზი / თამაში","type.resource":"საგანმანათლებლო რესურსი","details.open":"პროექტის გახსნა","details.region":"რეგიონი","details.school":"სკოლა","details.audience":"ვისთვის არის განკუთვნილი","details.subjects":"საგნები","details.description":"პროექტის აღწერა","details.back":"← ყველა პროექტი","details.app_language_note":"—","details.no_image":"გამოსახულება არ არის","details.no_description":"აღწერა არ არის მითითებული.","details.not_found_title":"პროექტი ვერ მოიძებნა","details.not_found_text":"მითითებული პროექტი არ არსებობს ან წაშლილია.","details.not_found_back":"← მთავარ გვერდზე დაბრუნება"}};
+  const t = key => I18N.strings[key] ?? key;
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"
+  }[c]));
+
+  const safeHref = url => /^https?:\/\//i.test(String(url || "")) ? url : "#";
+
   const params = new URLSearchParams(window.location.search);
   const projectId = parseInt(params.get("id"), 10);
   const container = document.getElementById("detail-container");
+  const idx = projectsData.findIndex(p => p.id === projectId);
+  const project = idx >= 0 ? projectsData[idx] : null;
 
-  const project = projectsData.find(p => p.id === projectId);
+  const switchEl = document.getElementById("lang-switch");
+  if (switchEl) {
+    if (project) switchEl.setAttribute("href", I18N.switchBaseHref + "?id=" + project.id);
+    switchEl.addEventListener("click", () => {
+      try { localStorage.setItem("gl_lang", I18N.otherLang); } catch (_) {}
+    });
+  }
 
   if (!project) {
     container.innerHTML = `
       <div class="not-found">
-        <h2>პროექტი ვერ მოიძებნა</h2>
-        <p>მითითებული პროექტი არ არსებობს ან წაშლილია.</p>
-        <a href="index.html" class="back-btn">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
-          მთავარ გვერდზე დაბრუნება
-        </a>
+        <h1>${esc(t("details.not_found_title"))}</h1>
+        <p>${esc(t("details.not_found_text"))}</p>
+        <a href="${esc(I18N.homeHref)}" class="not-found-btn">${esc(t("details.not_found_back"))}</a>
       </div>`;
   } else {
-    document.title = project.name + " — " + project.title;
+    const isEn = I18N.lang === "en";
+    const field = (kaKey, enKey) => (isEn && project[enKey]) ? project[enKey] : project[kaKey];
+
+    const author = field("name", "name_en");
+    const title = field("title", "title_en");
+    const region = field("region", "region_en");
+    const school = field("school", "school_en");
+    const audience = field("audience", "audience_en");
+    const subjects = field("subjects", "subjects_en");
+    const description = field("description", "description_en");
+
+    const fullTitle = `${author} — ${title}`;
+    document.title = fullTitle;
+
+    const rawDesc = (description || "").trim();
+    const descSnippet = rawDesc.length > 155 ? rawDesc.slice(0, 152).trimEnd() + "..." : rawDesc;
+    const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.setAttribute("content", val); };
+    const setHref = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.setAttribute("href", val); };
+    if (descSnippet) {
+      setMeta('meta[name="description"]', descSnippet);
+      setMeta('meta[property="og:description"]', descSnippet);
+      setMeta('meta[name="twitter:description"]', descSnippet);
+    }
+    setMeta('meta[property="og:title"]', fullTitle);
+    setMeta('meta[name="twitter:title"]', fullTitle);
+    const q = "?id=" + project.id;
+    setMeta('meta[property="og:url"]', I18N.canonicalBase + q);
+    setHref('link[rel="canonical"]', I18N.canonicalBase + q);
+    setHref('link[rel="alternate"][hreflang="ka"]', "https://teachers.geolab.edu.ge/project-details" + q);
+    setHref('link[rel="alternate"][hreflang="en"]', "https://teachers.geolab.edu.ge/en/project-details" + q);
+    setHref('link[rel="alternate"][hreflang="x-default"]', "https://teachers.geolab.edu.ge/project-details" + q);
+
+    const num = String(idx + 1).padStart(2, "0");
+    const total = String(projectsData.length).padStart(2, "0");
+    const typeLabel = t("type." + (project.type || "resource"));
 
     const imageHTML = project.image
-      ? `<img src="${project.image}" alt="${project.title}">`
-      : ``;
+      ? `<img src="${esc(I18N.base + project.image)}" alt="${esc(title)}">`
+      : `<span>${esc(t("details.no_image"))}</span>`;
+
+    const factRows = [
+      region   ? [t("details.region"), region] : null,
+      school   ? [t("details.school"), school] : null,
+      [t("details.audience"), audience || "—"],
+      [t("details.subjects"), subjects || "—"]
+    ].filter(Boolean);
+
+    const appLangNoteHTML = isEn
+      ? `<p class="app-lang-note">${esc(t("details.app_language_note"))}</p>`
+      : "";
 
     container.innerHTML = `
+      <div class="crumb-row">
+        <a href="${esc(I18N.backHref)}" class="back-link"><span>${esc(t("details.back"))}</span></a>
+        <span class="detail-num">${num} / ${total}</span>
+      </div>
+
       <div class="detail-layout">
-        <div class="detail-left animate-in">
-          <div class="detail-image-wrap${project.image ? '' : ' empty'}">
+        <div class="detail-left">
+          <div class="detail-image-wrap${project.image ? "" : " empty"}">
             ${imageHTML}
           </div>
-          <a href="${project.project_link}" target="_blank" class="open-project-btn">
-            პროექტის გახსნა
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l9.2-9.2M17 17V7H7"/></svg>
+          <a href="${esc(safeHref(project.project_link))}" target="_blank" rel="noopener noreferrer" class="open-project-btn">
+            ${esc(t("details.open"))} →
           </a>
+          ${appLangNoteHTML}
         </div>
 
         <div class="detail-right">
-          <div class="animate-in">
-            <div class="detail-name">${project.name}</div>
-            <div class="detail-title">${project.title}</div>
-            <div class="location-info">
-              ${project.region ? `<div class="location-region">რეგიონი: ${project.region}</div>` : ''}
-              ${project.school ? `<div class="location-school">სკოლა: ${project.school}</div>` : ''}
-            </div>
-          </div>
+          <div class="detail-type">${esc(typeLabel)}</div>
+          <h1 class="detail-name">${esc(author)}</h1>
+          <p class="detail-title">${esc(title)}</p>
 
-          <div class="meta-grid animate-in">
-            <div class="meta-card">
-              <div class="meta-label">ვისთვის არის განკუთვნილი</div>
-              <div class="meta-value">${project.audience || '—'}</div>
-            </div>
-            <div class="meta-card">
-              <div class="meta-label">საგნები</div>
-              <div class="meta-value">${project.subjects || '—'}</div>
-            </div>
-          </div>
+          <dl class="detail-facts">
+            ${factRows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}
+          </dl>
 
-          <div class="description-section animate-in">
-            <div class="description-heading">პროექტის აღწერა</div>
-            <div class="description-text">${project.description || 'აღწერა არ არის მითითებული.'}</div>
-          </div>
+          <section class="description-section">
+            <h2 class="description-heading">${esc(t("details.description"))}</h2>
+            <div class="description-text">${esc(description || t("details.no_description"))}</div>
+          </section>
         </div>
       </div>`;
   }

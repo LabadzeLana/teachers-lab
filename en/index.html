@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teachers’ Digital Resources</title>
+<meta name="description" content="AI-powered assistants, quizzes and virtual labs created by teachers at a GeoLab workshop.">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Teachers’ Digital Resources">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ka_GE">
+<meta property="og:url" content="https://teachers.geolab.edu.ge/en/">
+<meta property="og:title" content="Teachers’ Digital Resources — GeoLab">
+<meta property="og:description" content="AI-powered assistants, quizzes and virtual labs created by teachers at a GeoLab workshop.">
+<meta property="og:image" content="https://teachers.geolab.edu.ge/og-image-en.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Teachers’ Digital Resources — workshop “The Art of Using Artificial Intelligence”. 36 projects, 29 teachers.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Teachers’ Digital Resources — GeoLab">
+<meta name="twitter:description" content="AI-powered assistants, quizzes and virtual labs created by teachers at a GeoLab workshop.">
+<meta name="twitter:image" content="https://teachers.geolab.edu.ge/og-image-en.png">
+
+<link rel="canonical" href="https://teachers.geolab.edu.ge/en/">
+<link rel="alternate" hreflang="ka" href="https://teachers.geolab.edu.ge/">
+<link rel="alternate" hreflang="en" href="https://teachers.geolab.edu.ge/en/">
+<link rel="alternate" hreflang="x-default" href="https://teachers.geolab.edu.ge/">
+
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;500&family=Noto+Sans+Georgian:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../motion.css">
+<style>
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  html, body{ margin: 0; }
+  body{
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: var(--fs-body);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a{ color: inherit; text-decoration: none; }
+  :focus-visible{ outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap{ max-width: var(--container); margin: 0 auto; padding-inline: var(--gutter); }
+
+  /* ---------- top bar ---------- */
+  .bar{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar .wrap{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-block: 14px;
+  }
+  .brand{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: auto;
+    font-size: 16px;
+    font-weight: 400;
+    min-width: 0;
+  }
+  .logo-mark{
+    height: 22px;
+    width: auto;
+    display: block;
+    flex-shrink: 0;
+  }
+  .bar nav{
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+  }
+  .bar nav a{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 12px;
+    color: var(--ink-soft);
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+  .bar nav a:hover{
+    background: var(--paper-2);
+    color: var(--ink);
+  }
+  .bar nav a[aria-current="true"]{
+    color: var(--accent);
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 56px;
+    align-items: flex-end;
+    padding-block: 88px 72px;
+  }
+  .hero .main{
+    flex: 999 1 560px;
+    min-width: 0;
+  }
+  .kicker{
+    font-family: var(--sans);
+    font-size: 13px;
+    letter-spacing: .02em;
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+  h1{
+    margin: 0;
+    font-weight: 400;
+    font-size: var(--fs-hero);
+    line-height: 1.1;
+    max-width: max(15ch, min-content);
+  }
+  .lead{
+    margin: 28px 0 0;
+    font-size: var(--fs-lead);
+    line-height: 1.45;
+    color: var(--accent);
+    max-width: 34ch;
+  }
+  .intro{
+    margin: 28px 0 0;
+    color: var(--ink-soft);
+    max-width: 56ch;
+    line-height: 1.75;
+  }
+  .hero-side{
+    flex: 1 1 260px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .facts{
+    margin: 0;
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+    border-top: 1px solid var(--line);
+  }
+  .facts div{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .facts dt{ color: var(--muted); }
+  .facts dd{ margin: 0; }
+
+  /* ---------- projects ---------- */
+  .sec-head{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--ink);
+    padding-top: 18px;
+  }
+  h2{
+    margin: 0;
+    font-weight: 400;
+    font-size: var(--fs-h2);
+  }
+  .count{
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .controls{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 22px 0 44px;
+  }
+  .controls--has-note{
+    margin-bottom: 14px;
+  }
+  .app-lang-note{
+    margin: 0 0 36px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .chips, .views{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-family: var(--sans);
+  }
+  .chip{
+    font: inherit;
+    font-size: var(--fs-meta);
+    min-height: 44px;
+    padding: 10px 14px;
+    cursor: pointer;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink-soft);
+    border-radius: var(--radius);
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  }
+  .chip:hover{
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .chip[aria-pressed="true"]{
+    border-color: var(--accent);
+    background: var(--accent-tint);
+    color: var(--accent);
+  }
+  .chip .n{
+    color: var(--muted);
+    margin-left: 6px;
+  }
+  .chip:hover .n,
+  .chip[aria-pressed="true"] .n{
+    color: var(--accent);
+  }
+
+  /* ---------- card grid ---------- */
+  .grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    column-gap: 32px;
+    row-gap: 52px;
+  }
+  .card{
+    display: flex;
+    flex-direction: column;
+  }
+  .cover{
+    height: var(--cover-h);
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: var(--accent);
+    transition: background 0.2s ease;
+  }
+  .cover .num{
+    font-family: var(--sans);
+    font-size: var(--fs-label);
+    letter-spacing: .06em;
+    color: var(--ink-soft);
+  }
+  .cover svg{
+    align-self: flex-end;
+    width: 64px;
+    height: 64px;
+  }
+  .card .type{
+    font-family: var(--sans);
+    font-size: var(--fs-label);
+    letter-spacing: .04em;
+    color: var(--accent);
+    margin-top: 16px;
+  }
+  .card .title{
+    font-size: var(--fs-card);
+    line-height: 1.4;
+    margin-top: 6px;
+    overflow-wrap: break-word;
+  }
+  .card .author{
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+    color: var(--muted);
+    margin-top: 10px;
+  }
+  .card .open{
+    align-self: flex-start;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--accent);
+    margin-top: 14px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+  .card:hover .cover{ background: var(--accent-tint); }
+  .card:hover .open{ border-bottom-color: currentColor; }
+
+  /* ---------- list view ---------- */
+  .group{ margin-top: 48px; }
+  .group:first-child{ margin-top: 0; }
+  .group-head{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--ink);
+    padding-bottom: 12px;
+  }
+  .group-head h3{
+    margin: 0;
+    font-weight: 400;
+    font-size: 24px;
+  }
+  .row{
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) minmax(160px, 240px) 24px;
+    gap: 20px;
+    align-items: baseline;
+    padding: 16px 8px;
+    border-bottom: 1px solid var(--line);
+    transition: background 0.15s ease;
+  }
+  .row:hover{ background: var(--accent-tint); }
+  .row .num{
+    font-family: var(--sans);
+    font-size: var(--fs-label);
+    letter-spacing: .06em;
+    color: var(--muted);
+  }
+  .row .title{
+    font-size: 18px;
+    line-height: 1.45;
+    overflow-wrap: break-word;
+  }
+  .row .author{
+    font-family: var(--sans);
+    font-size: var(--fs-meta);
+    color: var(--muted);
+  }
+  .row:hover .num,
+  .row:hover .author{
+    color: var(--ink-soft);
+  }
+  .row .arr{
+    font-family: var(--sans);
+    color: var(--accent);
+  }
+
+  /* ---------- about + footer ---------- */
+  .about{
+    border-top: 1px solid var(--line);
+    background: var(--paper-2);
+    margin-top: 96px;
+  }
+  .about .wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 48px;
+    padding-block: 80px;
+  }
+  .about h2{ flex: 1 1 260px; }
+  .about .txt{
+    flex: 999 1 520px;
+    min-width: 0;
+    max-width: 64ch;
+    line-height: 1.75;
+  }
+  .about p{ margin: 0 0 18px; }
+  .about p:last-child{ margin-bottom: 0; }
+  .about p + p{ color: var(--ink-soft); }
+
+  footer .wrap{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-block: 28px 40px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  [hidden]{ display: none !important; }
+
+  @media (max-width: 640px){
+    .row{
+      grid-template-columns: 36px minmax(0, 1fr);
+      row-gap: 4px;
+    }
+    .row .author{ grid-column: 2; }
+    .row .arr{ display: none; }
+  }
+
+  @media (max-width: 480px){
+    .wrap{ padding-inline: 20px; }
+    .hero{ padding-block: 56px 48px; gap: 40px; }
+    h1{ font-size: 1.9rem; max-width: 100%; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior: auto; }
+    *{ transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="../logo.png" alt="" class="logo-mark">
+      <span>Teachers’ Digital Resources</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#projects" aria-current="true">Projects</a>
+      <a href="#about">About</a>
+      <a class="lang-switch" id="lang-switch" href="../" hreflang="ka" lang="ka" aria-label="Change language">ქარ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero">
+    <div class="main">
+      <div class="kicker rise">GeoLab / Digital learning resources</div>
+      <h1 class="rise r2">Teachers’ Digital Resources</h1>
+      <p class="lead rise r3">Workshop “The Art of Using Artificial Intelligence”</p>
+      <p class="intro rise r4">AI-powered assistants and mini-apps that teachers built for their own lessons during the workshop.</p>
+    </div>
+    <div class="hero-side">
+      <svg class="hero-glyphs" viewBox="0 0 296 60" style="width:100%;max-width:300px;height:auto;color:var(--accent)"
+           fill="none" stroke="currentColor" stroke-width="1.1" role="img"
+           aria-label="Assistant, lab, quiz, resource">
+        <g>
+          <path class="s" pathLength="1" d="M9 13h38v23H25l-9 8v-8H9z"/>
+          <circle class="dot"    cx="20" cy="24.5" r="1.6" fill="currentColor" stroke="none"/>
+          <circle class="dot d2" cx="28" cy="24.5" r="1.6" fill="currentColor" stroke="none"/>
+          <circle class="dot d3" cx="36" cy="24.5" r="1.6" fill="currentColor" stroke="none"/>
+        </g>
+        <g transform="translate(80 0)">
+          <path class="s" pathLength="1" d="M22 8h12M24.5 8v15L12 44.5A3 3 0 0 0 14.6 49h26.8a3 3 0 0 0 2.6-4.5L31.5 23V8"/>
+          <path class="s" pathLength="1" d="M16.5 37h23"/>
+          <circle class="bub"    cx="25" cy="43" r="1.4" fill="currentColor" stroke="none"/>
+          <circle class="bub b2" cx="31" cy="42" r="1"   fill="currentColor" stroke="none"/>
+        </g>
+        <g transform="translate(160 0)">
+          <rect class="s" pathLength="1" x="9"  y="9"  width="16" height="16"/>
+          <rect class="s" pathLength="1" x="31" y="9"  width="16" height="16"/>
+          <rect class="s" pathLength="1" x="9"  y="31" width="16" height="16"/>
+          <rect class="s" pathLength="1" x="31" y="31" width="16" height="16"/>
+          <path class="s" pathLength="1" d="M34.5 39l3.5 3.5 6-7"/>
+        </g>
+        <g transform="translate(240 0)">
+          <path class="s" pathLength="1" d="M28 16c-5-4-12-4.5-19-2.5v29c7-2 14-1.5 19 2.5 5-4 12-4.5 19-2.5v-29c-7-2-14-1.5-19 2.5z"/>
+          <path class="s" pathLength="1" d="M28 16v29"/>
+        </g>
+      </svg>
+      <dl class="facts rise r5">
+        <div><dt>Projects</dt><dd id="f-projects">36</dd></div>
+        <div><dt>Teachers</dt><dd id="f-teachers">29</dd></div>
+        <div><dt>Organiser</dt><dd>GeoLab</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projects" class="wrap">
+    <div class="sec-head">
+      <h2>Teachers’ projects</h2>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <div class="controls controls--has-note">
+      <div class="chips" role="group" aria-label="Filter by type" id="chips"></div>
+      <div class="views" role="group" aria-label="View">
+        <button type="button" class="chip" data-view="grid" aria-pressed="true">Cards</button>
+        <button type="button" class="chip" data-view="list" aria-pressed="false">List</button>
+      </div>
+    </div>
+    <p class="app-lang-note">Projects are in Georgian</p>
+    <div class="grid" id="grid"></div>
+    <div id="list" hidden></div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About the project</h2>
+      <div class="txt">
+        <p>The project aims to strengthen teachers’ digital and technological skills, bring modern artificial intelligence tools into the learning process, and create innovative educational resources.</p>
+        <p>During the workshop, teachers developed their own interactive assistants, quizzes and virtual labs that help students learn the material better and stay engaged.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Teachers’ Digital Resources © 2026</span>
+    <span>GeoLab</span>
+  </div>
+</footer>
+
+<script src="../projects-data.js"></script>
+<script>
+  const I18N = {"lang":"en","otherLang":"ka","base":"../","switchBaseHref":"../","strings":{"projects.showing":"Showing {shown} of {total}","projects.open":"Open →","filter.all":"All","filter.assistant":"Assistants","filter.lab":"Labs","filter.quiz":"Quizzes & games","filter.resource":"Resources","type.assistant":"Assistant","type.lab":"Virtual lab","type.quiz":"Quiz / game","type.resource":"Learning resource"}};
+
+  const t = (key, vars = {}) => {
+    const str = I18N.strings[key];
+    if (str == null) {
+      if (typeof console !== "undefined") console.warn("Missing i18n key:", key);
+      return key;
+    }
+    return str.replace(/\{(\w+)\}/g, (_, k) => (vars[k] != null ? String(vars[k]) : ""));
+  };
+
+  const TYPES = {
+    assistant: { label: t("type.assistant"), filter: t("filter.assistant") },
+    lab:       { label: t("type.lab"),       filter: t("filter.lab") },
+    quiz:      { label: t("type.quiz"),      filter: t("filter.quiz") },
+    resource:  { label: t("type.resource"),  filter: t("filter.resource") }
+  };
+
+  const GLYPH = {
+    assistant: '<path pathLength="1" d="M9 13h38v23H25l-9 8v-8H9z"/><circle pathLength="1" cx="20" cy="24.5" r="1.2"/><circle pathLength="1" cx="28" cy="24.5" r="1.2"/><circle pathLength="1" cx="36" cy="24.5" r="1.2"/>',
+    lab:       '<path pathLength="1" d="M22 8h12M24.5 8v15L12 44.5A3 3 0 0 0 14.6 49h26.8a3 3 0 0 0 2.6-4.5L31.5 23V8"/><path pathLength="1" d="M16.5 37h23"/><circle pathLength="1" cx="25" cy="42" r="1.5"/><circle pathLength="1" cx="32" cy="40" r="1"/>',
+    quiz:      '<rect pathLength="1" x="9" y="9" width="16" height="16"/><rect pathLength="1" x="31" y="9" width="16" height="16"/><rect pathLength="1" x="9" y="31" width="16" height="16"/><rect pathLength="1" x="31" y="31" width="16" height="16"/><path pathLength="1" d="M34.5 39l3.5 3.5 6-7"/>',
+    resource:  '<path pathLength="1" d="M28 16c-5-4-12-4.5-19-2.5v29c7-2 14-1.5 19 2.5 5-4 12-4.5 19-2.5v-29c-7-2-14-1.5-19 2.5z"/><path pathLength="1" d="M28 16v29"/>'
+  };
+
+  const projects = projectsData.map((p, index) => ({
+    ...p,
+    displayTitle: (I18N.lang === "en" && p.title_en) ? p.title_en : p.title,
+    displayAuthor: (I18N.lang === "en" && p.name_en) ? p.name_en : p.name,
+    type: TYPES[p.type] ? p.type : "resource",
+    num: String(index + 1).padStart(2, "0"),
+    href: "project-details.html?id=" + p.id
+  }));
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"
+  }[c]));
+
+  const svg = tKey => `<svg class="g" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${GLYPH[tKey]}</svg>`;
+
+  const urlParams = new URLSearchParams(window.location.search);
+  const reqFilter = urlParams.get("filter");
+  const reqView = urlParams.get("view");
+  let filter = (reqFilter === "all" || TYPES[reqFilter]) ? reqFilter : "all";
+  let view = (reqView === "list" || reqView === "grid") ? reqView : "grid";
+
+  document.getElementById("f-projects").textContent = projects.length;
+  document.getElementById("f-teachers").textContent = new Set(projects.map(p => p.name)).size;
+
+  function syncStateUI(){
+    document.querySelectorAll("[data-view]").forEach(b => {
+      b.setAttribute("aria-pressed", String(b.dataset.view === view));
+    });
+    const switchEl = document.getElementById("lang-switch");
+    if (switchEl) {
+      const qs = new URLSearchParams();
+      if (filter !== "all") qs.set("filter", filter);
+      if (view !== "grid") qs.set("view", view);
+      const q = qs.toString();
+      switchEl.setAttribute("href", I18N.switchBaseHref + (q ? "?" + q : ""));
+    }
+  }
+
+  function renderChips(){
+    const opts = [
+      ["all", t("filter.all"), projects.length],
+      ...Object.entries(TYPES).map(([k, v]) => [k, v.filter, projects.filter(p => p.type === k).length])
+    ];
+    document.getElementById("chips").innerHTML = opts.map(([k, l, c]) =>
+      `<button type="button" class="chip" data-filter="${k}" aria-pressed="${k === filter}">${esc(l)}<span class="n">${c}</span></button>`
+    ).join("");
+  }
+
+  function render(){
+    const items = filter === "all" ? projects : projects.filter(p => p.type === filter);
+    document.getElementById("count").textContent = t("projects.showing", { shown: items.length, total: projects.length });
+
+    document.getElementById("grid").innerHTML = items.map(p => `
+      <a class="card reveal" href="${p.href}" target="_blank" rel="noopener noreferrer">
+        <div class="cover"><span class="num">${p.num}</span>${svg(p.type)}</div>
+        <span class="type">${esc(TYPES[p.type].label)}</span>
+        <span class="title">${esc(p.displayTitle)}</span>
+        <span class="author">${esc(p.displayAuthor)}</span>
+        <span class="open">${esc(t("projects.open"))}</span>
+      </a>`).join("");
+
+    document.getElementById("list").innerHTML = Object.entries(TYPES)
+      .filter(([k]) => filter === "all" || filter === k)
+      .map(([k, v]) => {
+        const g = projects.filter(p => p.type === k);
+        return `
+          <div class="group">
+            <div class="group-head"><h3>${esc(v.filter)}</h3><span class="count">${g.length}</span></div>
+            ${g.map(p => `
+              <a class="row reveal" href="${p.href}" target="_blank" rel="noopener noreferrer">
+                <span class="num">${p.num}</span>
+                <span class="title">${esc(p.displayTitle)}</span>
+                <span class="author">${esc(p.displayAuthor)}</span>
+                <span class="arr" aria-hidden="true">→</span>
+              </a>`).join("")}
+          </div>`;
+      }).join("");
+
+    document.getElementById("grid").hidden = view !== "grid";
+    document.getElementById("list").hidden = view !== "list";
+    syncStateUI();
+    window.glRevealScan && window.glRevealScan();
+  }
+
+  document.addEventListener("click", e => {
+    const f = e.target.closest("[data-filter]");
+    if (f) {
+      filter = f.dataset.filter;
+      renderChips();
+      render();
+      const btn = document.querySelector(`[data-filter="${filter}"]`);
+      if (btn) btn.focus();
+      return;
+    }
+
+    const v = e.target.closest("[data-view]");
+    if (v) {
+      view = v.dataset.view;
+      render();
+      return;
+    }
+
+    const switchEl = e.target.closest("#lang-switch");
+    if (switchEl) {
+      try { localStorage.setItem("gl_lang", I18N.otherLang); } catch (_) {}
+      return;
+    }
+
+    const navLink = e.target.closest("header nav a:not(#lang-switch)");
+    if (navLink) {
+      document.querySelectorAll("header nav a").forEach(a => a.removeAttribute("aria-current"));
+      navLink.setAttribute("aria-current", "true");
+    }
+  });
+
+  renderChips();
+  render();
+</script>
+<script src="../motion.js"></script>
+</body>
+</html>
