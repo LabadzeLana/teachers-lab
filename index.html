@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;500&family=Noto+Sans+Georgian:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="motion.css">
 <style>
   *{ box-sizing: border-box; }
   html{ scroll-behavior: smooth; }
@@ -114,8 +115,14 @@
     max-width: 56ch;
     line-height: 1.75;
   }
-  .facts{
+  .hero-side{
     flex: 1 1 260px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+  .facts{
     margin: 0;
     font-family: var(--sans);
     font-size: var(--fs-meta);
@@ -385,17 +392,46 @@
 <main id="top">
   <section class="wrap hero">
     <div class="main">
-      <div class="kicker">ჯეოლაბი / ციფრული საგანმანათლებლო რესურსები</div>
-      <h1>მასწავლებლების ციფრული რესურსები</h1>
-      <p class="lead">ვორქშოპი „ხელოვნური ინტელექტის გამოყენების ხელოვნება“</p>
-      <p class="intro">ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები და მინიპროგრამები, რომლებიც მასწავლებლებმა ვორქშოპის ფარგლებში შექმნეს საკუთარი გაკვეთილებისთვის.</p>
+      <div class="kicker rise">ჯეოლაბი / ციფრული საგანმანათლებლო რესურსები</div>
+      <h1 class="rise r2">მასწავლებლების ციფრული რესურსები</h1>
+      <p class="lead rise r3">ვორქშოპი „ხელოვნური ინტელექტის გამოყენების ხელოვნება“</p>
+      <p class="intro rise r4">ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები და მინიპროგრამები, რომლებიც მასწავლებლებმა ვორქშოპის ფარგლებში შექმნეს საკუთარი გაკვეთილებისთვის.</p>
     </div>
-    <dl class="facts">
-      <div><dt>პროექტები</dt><dd id="f-projects"></dd></div>
-      <div><dt>მასწავლებლები</dt><dd id="f-teachers"></dd></div>
-      <div><dt>ორგანიზატორი</dt><dd>ჯეოლაბი</dd></div>
-      <div><dt>წელი</dt><dd>2026</dd></div>
-    </dl>
+    <div class="hero-side">
+      <svg class="hero-glyphs" viewBox="0 0 296 60" style="width:100%;max-width:300px;height:auto;color:var(--accent)"
+           fill="none" stroke="currentColor" stroke-width="1.1" role="img"
+           aria-label="ასისტენტი, ლაბორატორია, ქვიზი, რესურსი">
+        <g>
+          <path class="s" pathLength="1" d="M9 13h38v23H25l-9 8v-8H9z"/>
+          <circle class="dot"    cx="20" cy="24.5" r="1.6" fill="currentColor" stroke="none"/>
+          <circle class="dot d2" cx="28" cy="24.5" r="1.6" fill="currentColor" stroke="none"/>
+          <circle class="dot d3" cx="36" cy="24.5" r="1.6" fill="currentColor" stroke="none"/>
+        </g>
+        <g transform="translate(80 0)">
+          <path class="s" pathLength="1" d="M22 8h12M24.5 8v15L12 44.5A3 3 0 0 0 14.6 49h26.8a3 3 0 0 0 2.6-4.5L31.5 23V8"/>
+          <path class="s" pathLength="1" d="M16.5 37h23"/>
+          <circle class="bub"    cx="25" cy="43" r="1.4" fill="currentColor" stroke="none"/>
+          <circle class="bub b2" cx="31" cy="42" r="1"   fill="currentColor" stroke="none"/>
+        </g>
+        <g transform="translate(160 0)">
+          <rect class="s" pathLength="1" x="9"  y="9"  width="16" height="16"/>
+          <rect class="s" pathLength="1" x="31" y="9"  width="16" height="16"/>
+          <rect class="s" pathLength="1" x="9"  y="31" width="16" height="16"/>
+          <rect class="s" pathLength="1" x="31" y="31" width="16" height="16"/>
+          <path class="s" pathLength="1" d="M34.5 39l3.5 3.5 6-7"/>
+        </g>
+        <g transform="translate(240 0)">
+          <path class="s" pathLength="1" d="M28 16c-5-4-12-4.5-19-2.5v29c7-2 14-1.5 19 2.5 5-4 12-4.5 19-2.5v-29c-7-2-14-1.5-19 2.5z"/>
+          <path class="s" pathLength="1" d="M28 16v29"/>
+        </g>
+      </svg>
+      <dl class="facts rise r5">
+        <div><dt>პროექტები</dt><dd id="f-projects"></dd></div>
+        <div><dt>მასწავლებლები</dt><dd id="f-teachers"></dd></div>
+        <div><dt>ორგანიზატორი</dt><dd>ჯეოლაბი</dd></div>
+        <div><dt>წელი</dt><dd>2026</dd></div>
+      </dl>
+    </div>
   </section>
 
   <section id="projects" class="wrap">
@@ -442,10 +478,10 @@
   };
 
   const GLYPH = {
-    assistant: '<path d="M9 13h38v23H25l-9 8v-8H9z"/><circle cx="20" cy="24.5" r="1.2"/><circle cx="28" cy="24.5" r="1.2"/><circle cx="36" cy="24.5" r="1.2"/>',
-    lab:       '<path d="M22 8h12M24.5 8v15L12 44.5A3 3 0 0 0 14.6 49h26.8a3 3 0 0 0 2.6-4.5L31.5 23V8"/><path d="M16.5 37h23"/><circle cx="25" cy="42" r="1.5"/><circle cx="32" cy="40" r="1"/>',
-    quiz:      '<rect x="9" y="9" width="16" height="16"/><rect x="31" y="9" width="16" height="16"/><rect x="9" y="31" width="16" height="16"/><rect x="31" y="31" width="16" height="16"/><path d="M34.5 39l3.5 3.5 6-7"/>',
-    resource:  '<path d="M28 16c-5-4-12-4.5-19-2.5v29c7-2 14-1.5 19 2.5 5-4 12-4.5 19-2.5v-29c-7-2-14-1.5-19 2.5z"/><path d="M28 16v29"/>'
+    assistant: '<path pathLength="1" d="M9 13h38v23H25l-9 8v-8H9z"/><circle pathLength="1" cx="20" cy="24.5" r="1.2"/><circle pathLength="1" cx="28" cy="24.5" r="1.2"/><circle pathLength="1" cx="36" cy="24.5" r="1.2"/>',
+    lab:       '<path pathLength="1" d="M22 8h12M24.5 8v15L12 44.5A3 3 0 0 0 14.6 49h26.8a3 3 0 0 0 2.6-4.5L31.5 23V8"/><path pathLength="1" d="M16.5 37h23"/><circle pathLength="1" cx="25" cy="42" r="1.5"/><circle pathLength="1" cx="32" cy="40" r="1"/>',
+    quiz:      '<rect pathLength="1" x="9" y="9" width="16" height="16"/><rect pathLength="1" x="31" y="9" width="16" height="16"/><rect pathLength="1" x="9" y="31" width="16" height="16"/><rect pathLength="1" x="31" y="31" width="16" height="16"/><path pathLength="1" d="M34.5 39l3.5 3.5 6-7"/>',
+    resource:  '<path pathLength="1" d="M28 16c-5-4-12-4.5-19-2.5v29c7-2 14-1.5 19 2.5 5-4 12-4.5 19-2.5v-29c-7-2-14-1.5-19 2.5z"/><path pathLength="1" d="M28 16v29"/>'
   };
 
   const projects = projectsData.map((p, index) => ({
@@ -459,7 +495,7 @@
     "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"
   }[c]));
 
-  const svg = t => `<svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${GLYPH[t]}</svg>`;
+  const svg = t => `<svg class="g" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${GLYPH[t]}</svg>`;
 
   let filter = "all";
   let view = "grid";
@@ -482,7 +518,7 @@
     document.getElementById("count").textContent = `ნაჩვენებია ${items.length} / ${projects.length}`;
 
     document.getElementById("grid").innerHTML = items.map(p => `
-      <a class="card" href="${p.href}" target="_blank" rel="noopener noreferrer">
+      <a class="card reveal" href="${p.href}" target="_blank" rel="noopener noreferrer">
         <div class="cover"><span class="num">${p.num}</span>${svg(p.type)}</div>
         <span class="type">${TYPES[p.type].label}</span>
         <span class="title">${esc(p.title)}</span>
@@ -498,7 +534,7 @@
           <div class="group">
             <div class="group-head"><h3>${v.filter}</h3><span class="count">${g.length}</span></div>
             ${g.map(p => `
-              <a class="row" href="${p.href}" target="_blank" rel="noopener noreferrer">
+              <a class="row reveal" href="${p.href}" target="_blank" rel="noopener noreferrer">
                 <span class="num">${p.num}</span>
                 <span class="title">${esc(p.title)}</span>
                 <span class="author">${esc(p.name)}</span>
@@ -509,6 +545,7 @@
 
     document.getElementById("grid").hidden = view !== "grid";
     document.getElementById("list").hidden = view !== "list";
+    window.glRevealScan && window.glRevealScan();
   }
 
   document.addEventListener("click", e => {
@@ -540,5 +577,6 @@
   renderChips();
   render();
 </script>
+<script src="motion.js"></script>
 </body>
 </html>
