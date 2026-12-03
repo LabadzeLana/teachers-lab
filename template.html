@@ -541,7 +541,7 @@
     displayAuthor: (I18N.lang === "en" && p.name_en) ? p.name_en : p.name,
     type: TYPES[p.type] ? p.type : "resource",
     num: String(index + 1).padStart(2, "0"),
-    href: I18N.base + "project-details.html?id=" + p.id
+    href: "project-details.html?id=" + p.id
   }));
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({

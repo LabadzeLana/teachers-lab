@@ -37,5 +37,19 @@
   "about.p1": "The project aims to strengthen teachers’ digital and technological skills, bring modern artificial intelligence tools into the learning process, and create innovative educational resources.",
   "about.p2": "During the workshop, teachers developed their own interactive assistants, quizzes and virtual labs that help students learn the material better and stay engaged.",
   "footer.copyright": "Teachers’ Digital Resources © 2026",
-  "footer.org": "GeoLab"
+  "footer.org": "GeoLab",
+  "details.page_title": "Project details",
+  "details.open": "Open project",
+  "details.region": "Region",
+  "details.school": "School",
+  "details.audience": "Who it's for",
+  "details.subjects": "Subjects",
+  "details.description": "About the project",
+  "details.back": "← All projects",
+  "details.app_language_note": "The project itself is in Georgian",
+  "details.no_image": "No image available",
+  "details.no_description": "No description provided.",
+  "details.not_found_title": "Project not found",
+  "details.not_found_text": "The requested project does not exist or has been removed.",
+  "details.not_found_back": "← Back to home"
 }

@@ -12,7 +12,12 @@ const projectsData = [
     "image": "ანა ნათენაძე.png",
     "type": "resource",
     "name_en": "Ana Natenadze",
-    "title_en": "Fables — Sulkhan-Saba Orbeliani’s “Wounded by the Tongue”"
+    "title_en": "Fables — Sulkhan-Saba Orbeliani’s “Wounded by the Tongue”",
+    "region_en": "Tbilisi",
+    "school_en": "Tbilisi Public School No. 221",
+    "audience_en": "First project — a website for students. Second — for teachers.",
+    "subjects_en": "Georgian Language and Literature",
+    "description_en": "First — a website where Sulkhan-Saba’s fable is presented thoroughly both visually and in content, intended for students. While studying this work, students will find this resource useful for analysing the text better, formulating the problem accurately and finding ways to solve it, with attention also given to language. Second — a personal assistant for the teacher, helping to plan lessons, generate creative ideas and design engaging classes."
   },
   {
     "id": 1,
@@ -27,7 +32,12 @@ const projectsData = [
     "image": "ანა ბელქანია.png",
     "type": "lab",
     "name_en": "Ana Belkania",
-    "title_en": "ChemDetective — Virtual Chemistry Lab"
+    "title_en": "ChemDetective — Virtual Chemistry Lab",
+    "region_en": "Samegrelo-Zemo Svaneti",
+    "school_en": "Ilia Chavchavadze Zugdidi Public School No. 7; Tsaishi Public School, Zugdidi Municipality",
+    "audience_en": "For students",
+    "subjects_en": "Chemistry",
+    "description_en": "I created this for the initial stage to deepen students’ interest in learning Chemistry."
   },
   {
     "id": 2,
@@ -42,7 +52,12 @@ const projectsData = [
     "image": "დიანა_მაკალათია_2.svg",
     "type": "resource",
     "name_en": "Diana Makalatia",
-    "title_en": "Speech Cards for Students with Special Educational Needs"
+    "title_en": "Speech Cards for Students with Special Educational Needs",
+    "region_en": "Imereti",
+    "school_en": "Kutaisi Public School No. 23",
+    "audience_en": "For students",
+    "subjects_en": "Georgian Language, specifically speech",
+    "description_en": "The speech cards I made are truly effective because I used real photos — the parent sent me photos of the student’s favourite objects. In special education, using photos of real objects familiar to the student is much more effective than standard unfamiliar drawings. Personalised speech cards (part of AAC — Augmentative and Alternative Communication) help a non-speaking autistic student in the following key areas: Establishing communication and expressing basic needs; expressing wishes without aggression: when a child cannot say what they want, this often leads to frustration, crying or behavioural difficulties. By handing over a card (or tapping it), they can easily let you know what they want at that moment. Increasing independence: the child learns that they can influence their environment and express their own choices. 2. High motivation and quick comprehension (the power of personalisation) Familiar context: because the photos show their favourite real items, they do not need to spend extra energy perceiving and decoding unfamiliar images. Emotional connection: familiar objects evoke positive emotions, sharply increasing motivation to learn and communicate. 3. Developing cognitive and language skills Associative thinking: the child connects a real object with its two-dimensional image (photo). Improving receptive language: when you show a card while clearly saying the name of the object, they form a link between the word and the object. Readiness for reading (global reading): because the photos also have labels, the child will subconsciously begin remembering the visual form of the word, supporting global reading skills later on."
   },
   {
     "id": 3,
@@ -57,7 +72,12 @@ const projectsData = [
     "image": "ზინაიდა დვალიშვილი.png",
     "type": "resource",
     "name_en": "Zinaida Dvalishvili",
-    "title_en": "Safe Internet — Digital Citizenship"
+    "title_en": "Safe Internet — Digital Citizenship",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Rustavi “Innovations School”",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "The “Safe Internet” project is a fun website with a built-in game where students travel through a digital maze. They must answer questions about passwords and protecting personal data and collect safety symbols. Without memorising rules by rote, they easily learn how to protect themselves online through play. All of this helps them become safe and responsible digital citizens."
   },
   {
     "id": 4,
@@ -72,7 +92,12 @@ const projectsData = [
     "image": "ზინაიდა_დვალიშვილი_4.png",
     "type": "quiz",
     "name_en": "Zinaida Dvalishvili",
-    "title_en": "Geo-keyboard: Learning the Keyboard"
+    "title_en": "Geo-keyboard: Learning the Keyboard",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Rustavi “Innovations School”",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "There are many platforms online for learning to type, but apps for learning the Georgian keyboard are almost impossible to find. This project is designed for primary school students so they can easily master the keyboard and see a clear connection between the English and Georgian keyboard layouts."
   },
   {
     "id": 5,
@@ -87,7 +112,12 @@ const projectsData = [
     "image": "ეკა_კევლიშვილი_5.svg",
     "type": "assistant",
     "name_en": "Eka Kevlishvili",
-    "title_en": "Computer Technology Teacher’s Assistant"
+    "title_en": "Computer Technology Teacher’s Assistant",
+    "region_en": "Kakheti",
+    "school_en": "Academician Vasil Gulisashvili Giorgitsminda Public School, Sagarejo Municipality",
+    "audience_en": "For teachers",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "Helps the teacher prepare learning resources, lesson plans and summative assessments."
   },
   {
     "id": 6,
@@ -102,7 +132,12 @@ const projectsData = [
     "image": "ეკა კევლიშვილი.png",
     "type": "quiz",
     "name_en": "Eka Kevlishvili",
-    "title_en": "Digital Citizenship Interactive Quiz"
+    "title_en": "Digital Citizenship Interactive Quiz",
+    "region_en": "Kakheti",
+    "school_en": "Academician Vasil Gulisashvili Giorgitsminda Public School, Sagarejo Municipality",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "Students will test themselves on how well they know what a good digital citizen should be like."
   },
   {
     "id": 7,
@@ -117,7 +152,12 @@ const projectsData = [
     "image": "ელიზა_ბაგალიშვილი_7.svg",
     "type": "assistant",
     "name_en": "Eliza Bagalishvili",
-    "title_en": "Computer Technology Teacher’s Assistant"
+    "title_en": "Computer Technology Teacher’s Assistant",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Rustavi Public School No. 12",
+    "audience_en": "For Computer Technology (ICT) teachers",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "Helps the teacher plan a high-quality learning process, create resources and assess students."
   },
   {
     "id": 8,
@@ -132,7 +172,12 @@ const projectsData = [
     "image": "ელიზა_ბაგალიშვილი_8.png",
     "type": "resource",
     "name_en": "Eliza Bagalishvili",
-    "title_en": "Digital Citizen"
+    "title_en": "Digital Citizen",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Rustavi Public School No. 12",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT), Civic Education, Media Literacy",
+    "description_en": "The aim of the project is not only to develop students’ technical (coding) skills, but also to shape them into responsible digital citizens. Students complete creative tasks that combine visual coding in Scratch with civic responsibility to build a safe digital environment."
   },
   {
     "id": 9,
@@ -147,7 +192,12 @@ const projectsData = [
     "image": "ელზა_მოსეშვილი_9.svg",
     "type": "assistant",
     "name_en": "Elza Moseshvili",
-    "title_en": "Russian Language Teacher’s Assistant"
+    "title_en": "Russian Language Teacher’s Assistant",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Rustavi Public School No. 15",
+    "audience_en": "For teachers",
+    "subjects_en": "Russian and Georgian Languages",
+    "description_en": "The project will help teachers develop learning resources and lesson plans."
   },
   {
     "id": 10,
@@ -162,7 +212,12 @@ const projectsData = [
     "image": "ეთერ_მაისურაძე_10.svg",
     "type": "assistant",
     "name_en": "Eter Maisuradze",
-    "title_en": "Teacher’s Assistant"
+    "title_en": "Teacher’s Assistant",
+    "region_en": "Samtskhe-Javakheti",
+    "school_en": "Tsikhisjvari Public School, Borjomi Municipality",
+    "audience_en": "The resource is specially adapted for primary school students (Grades 3 and 4). The texts are simplified and enriched with thematic visual elements (emojis). Its format and style make it particularly effective for children who are currently learning Georgian and face language barriers — the interactive game makes learning the language easier and more enjoyable.",
+    "subjects_en": "Developing critical thinking: students learn that before making a decision it is essential to check the facts and hear both sides. Social-emotional skills: the game develops empathy and shows the importance of helping others responsibly. Language practice: through a fun process, students understand what they read better and expand their vocabulary.",
+    "description_en": "Will help the teacher plan the learning process effectively, introduce modern educational standards and develop students’ digital literacy."
   },
   {
     "id": 11,
@@ -177,7 +232,12 @@ const projectsData = [
     "image": "რუსუდან_გორგაძე_11.svg",
     "type": "assistant",
     "name_en": "Rusudan Gorgadze",
-    "title_en": "Primary School (Grades 1–4) Maths Teacher’s Assistant"
+    "title_en": "Primary School (Grades 1–4) Maths Teacher’s Assistant",
+    "region_en": "Tbilisi",
+    "school_en": "Tbilisi Public School No. 167; Vakhtang Gzirishvili Tbilisi Public School No. 173",
+    "audience_en": "For teachers",
+    "subjects_en": "Primary School Mathematics",
+    "description_en": "Can create lesson plans and fun activities."
   },
   {
     "id": 12,
@@ -192,7 +252,12 @@ const projectsData = [
     "image": "ჟუჟუნა_ბარამაშვილი_12.svg",
     "type": "resource",
     "name_en": "Zhuzhuna Baramashvili",
-    "title_en": "Mathematics and Mathematicians"
+    "title_en": "Mathematics and Mathematicians",
+    "region_en": "Shida Kartli",
+    "school_en": "Kirbali Public School, Gori District",
+    "audience_en": "For students",
+    "subjects_en": "Mathematics",
+    "description_en": "Gives students an idea of what famous people thought about mathematics and shows that mathematics is the foundation of all sciences."
   },
   {
     "id": 13,
@@ -207,7 +272,12 @@ const projectsData = [
     "image": "ლელა_ლელაძე_13.png",
     "type": "resource",
     "name_en": "Lela Leladze",
-    "title_en": "Cybersecurity, Digital Ethics and Copyright"
+    "title_en": "Cybersecurity, Digital Ethics and Copyright",
+    "region_en": "Imereti",
+    "school_en": "Akaki Tsereteli Kutaisi Public School No. 1; Partskhanakanebi Public School No. 1, Tskaltubo Municipality; Partskhanakanebi Public School No. 3, Tskaltubo Municipality",
+    "audience_en": "For anyone interested in this topic",
+    "subjects_en": "ICT, Civic Education, Law",
+    "description_en": "Deepen awareness of copyright and cybersecurity."
   },
   {
     "id": 14,
@@ -222,7 +292,12 @@ const projectsData = [
     "image": "ხატია_პარსალიშვილი_14.png",
     "type": "resource",
     "name_en": "Khatia Parsalishvili",
-    "title_en": "Learning Resource — The Cat and the Tiger"
+    "title_en": "Learning Resource — The Cat and the Tiger",
+    "region_en": "Tbilisi",
+    "school_en": "International Maarif School",
+    "audience_en": "The project is intended for students (especially non-Georgian/international primary students in Grades 3 and 4, though it is engaging for any student).",
+    "subjects_en": "Georgian Language and Literature, Civic Education (developing personal and social skills).",
+    "description_en": "This is an interactive, branching web game created with the help of AI, based on a well-known Georgian folk tale. In the game, the student takes on the role of the tiger, listens to the cat’s story and decides how to act: take immediate action based on the first thing they hear, or ask questions first to find out the truth. Every decision has its own consequence, followed at the end of the game by a modern, critical reflection on Georgian proverbs (for example, “Ask-not reporter...” [„არა მკითხე მოამბეო...“]). Purpose and target audience: the resource is specially adapted for primary school students (Grades 3 and 4). The texts are simplified and enriched with thematic visual elements (emojis). Its format and style make it particularly effective for children who are currently learning Georgian and face language barriers — the interactive game makes learning the language easier and more enjoyable. The main educational goals of the project are: Developing critical thinking: students learn that before making a decision it is essential to check the facts and hear both sides. Social-emotional skills: the game develops empathy and shows the importance of helping others responsibly. Language practice: through a fun process, students understand what they read better and expand their vocabulary. Skills this resource helps develop: Critical thinking and media literacy: students learn to verify information, listen to both sides and draw logical, fact-based conclusions instead of acting rashly. Language and communication skills: the interactive and visual format makes text comprehension much easier for non-Georgian and international Grade 3 and 4 students, enriches their vocabulary and helps overcome language barriers naturally during gameplay. Social-emotional skills (SEL) and empathy: the project helps manage emotions (such as sudden anger), understand another’s situation and practise empathy. Conflict prevention: students clearly see how misunderstandings can be resolved peacefully through dialogue and how aggression can be avoided. Decision-making and responsibility: because the game branches, children make choices independently and analyse the direct outcomes of their actions, building a sense of responsibility."
   },
   {
     "id": 15,
@@ -237,7 +312,12 @@ const projectsData = [
     "image": "ქრისტინა_ქუთათელაძე_15.svg",
     "type": "assistant",
     "name_en": "Kristina Kutateladze",
-    "title_en": "“Kariero” — an AI-Powered Assistant"
+    "title_en": "“Kariero” — an AI-Powered Assistant",
+    "region_en": "Imereti",
+    "school_en": "Tskaltubo Public School No. 4; Tskaltubo St. Gabriel the Bishop Orthodox School-Gymnasium",
+    "audience_en": "The project is intended for Grade 11–12 teachers who teach the elective subject “Career Guidance and Planning”. Primary user (teacher): uses the assistant to develop lesson plans, assignments, syllabi and curricula effectively and creatively. Final beneficiaries (students): receive modern, interactive learning materials aligned with the national curriculum, helping them choose their future profession and career path wisely.",
+    "subjects_en": "The project covers the upper-secondary (Grades 11–12) elective subject “Career Guidance and Planning”. Given the nature of the subject, it also integrates closely in an interdisciplinary way with: Civic Education (labour rights, citizenship and social responsibility); Foundations of Entrepreneurship / Economics (financial literacy and labour market demands); Information and Communication Technologies (ICT) (digital skills, AI tools and digital formats for CVs and portfolios).",
+    "description_en": "What the project does and how it helps: For teachers: Time-saving and planning: generates lesson plans, syllabi and curricula aligned with the National Curriculum in seconds. Interactive resources: creates varied assignments, case studies, role-play activities and project tasks. Assessment system: builds transparent rubrics and criteria for assessing students’ practical skills. For students (final outcome): Self-discovery and orientation: helps them better understand their interests, strengths and potential. Practical skills: teaches how to write a CV properly, draft a cover letter, handle job interviews and assemble a portfolio. Informed choices: provides information on current labour market trends, future professions and further education pathways, helping them make well-considered career decisions."
   },
   {
     "id": 16,
@@ -252,7 +332,12 @@ const projectsData = [
     "image": "მარი_ჩახვაშვილი_16.png",
     "type": "resource",
     "name_en": "Mari Chakhvashvili",
-    "title_en": "Computer Technology at School"
+    "title_en": "Computer Technology at School",
+    "region_en": "Tbilisi",
+    "school_en": "Tbilisi Public School No. 2; Tsilkani Public School",
+    "audience_en": "For teachers and students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "My website project will help Computer Technology teachers and students learn topics related to the subject."
   },
   {
     "id": 17,
@@ -267,7 +352,12 @@ const projectsData = [
     "image": "მაკა_კალანდაძე_17.svg",
     "type": "assistant",
     "name_en": "Maka Kalandadze",
-    "title_en": "Task 1: Personal Assistant; Task 2: “Don’t Believe You’re Alone!”"
+    "title_en": "Task 1: Personal Assistant; Task 2: “Don’t Believe You’re Alone!”",
+    "region_en": "Adjara",
+    "school_en": "Chakvi St. David the Pious School-Gymnasium; Chakvi Public School No. 1, Kobuleti Municipality",
+    "audience_en": "Task 1: my assistant can be used by primary school teachers and students for integration with other subjects. Task 2: the project’s aim is to see the internet from a completely different angle and use it functionally, helping children with special needs through resources created with the programmes we studied.",
+    "subjects_en": "Computer Technology (ICT), as well as primary school subjects for anyone wanting to create resources by integrating technology.",
+    "description_en": "1. Quickly and engagingly create useful resources — assignments, tests and practical tasks — reinforce acquired knowledge and build quick creative exercises, showing that the more clearly you define a task’s purpose and meaning, the faster and more accurate the response you will certainly receive. 2. Finding up-to-date resources and conducting research; creating informational brochures, e-books and educational games; creating and voicing animations with AI tools."
   },
   {
     "id": 18,
@@ -282,7 +372,12 @@ const projectsData = [
     "image": "მარიამი_ბერია_18.png",
     "type": "resource",
     "name_en": "Mariami Beria",
-    "title_en": "Rights Academy"
+    "title_en": "Rights Academy",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Kazreti Public School No. 1, Bolnisi Municipality",
+    "audience_en": "For Grade 9 students",
+    "subjects_en": "Civic Education",
+    "description_en": "“Rights Academy” turns Grade 9 Civic Education lessons into an interactive, student-centred process where dry legal articles come to life through the “City of Rights” visualisation, real-life situational tasks and gamification elements. The portal helps students develop critical thinking, easily compare international and national documents and learn collaboratively in pairs, helping connect abstract topics to everyday life."
   },
   {
     "id": 19,
@@ -297,7 +392,12 @@ const projectsData = [
     "image": "მარიამ_მაჭარაშვილი_19.png",
     "type": "resource",
     "name_en": "Mariam Macharashvili",
-    "title_en": "Dyslexia Classes"
+    "title_en": "Dyslexia Classes",
+    "region_en": "Shida Kartli",
+    "school_en": "Urbnisi Public School, Kareli Municipality",
+    "audience_en": "This is a single project-lesson designed for a student with dyslexia",
+    "subjects_en": "English, Special Educational Needs",
+    "description_en": "This project assignment uses a multimodal approach for a student with dyslexia, helping them receive and easily absorb learning material through different sensory channels."
   },
   {
     "id": 20,
@@ -312,7 +412,12 @@ const projectsData = [
     "image": "ნატო_სომხიშვილი_20.png",
     "type": "assistant",
     "name_en": "Nato Somkhishvili",
-    "title_en": "Shota Rustaveli’s Digital Treasury and AI GitHub Assistant"
+    "title_en": "Shota Rustaveli’s Digital Treasury and AI GitHub Assistant",
+    "region_en": "Shida Kartli",
+    "school_en": "Bekami Public School, Khashuri Municipality; Tsromi Public School, Khashuri Municipality",
+    "audience_en": "Digital resource for students; AI assistant for teachers",
+    "subjects_en": "Georgian Literature and Information Technology",
+    "description_en": "1. The first project, a digital resource, is for students in Grades 5–6 when they first encounter The Knight in the Panther’s Skin. The resource is engaging, and the aphorisms presented in it (with explanations) are easy for children to grasp. Students also meet the main characters visually, explore the route and complete a quiz at the end. The resource is varied, informative and engaging, which is essential for motivation and further study of The Knight in the Panther’s Skin. 2. The second project is a digital GitHub assistant. In a digital environment where so many questions arise and digital resources are used so actively, it is essential to publish and share them with the community, and GitHub is the best website for this. From my own experience, I needed to create an assistant that would help me upload files to the site. I believe my assistant gives more accurate and thorough answers on this topic because it only knows about GitHub and will not make mistakes."
   },
   {
     "id": 21,
@@ -327,7 +432,12 @@ const projectsData = [
     "image": "ფიქრია_გაბრიჭიძე_21.png",
     "type": "assistant",
     "name_en": "Pikria Gabrichidze",
-    "title_en": "Digital Source Analyzer"
+    "title_en": "Digital Source Analyzer",
+    "region_en": "Tbilisi",
+    "school_en": "Tbilisi Public School No. 122",
+    "audience_en": "For students",
+    "subjects_en": "The resource is universal, as it helps develop information-searching, processing, analysis and critical-thinking skills, which are important across every subject.",
+    "description_en": "I created Digital Source Analyzer to develop students’ digital literacy and critical-thinking skills. Students often encounter misinformation, easily trust information found online and answers generated by artificial intelligence (AI), and use the data they get without thinking. My aim is to teach them how to evaluate the reliability of information, fact-check, think independently and use what they learn responsibly. To do this, I built an interactive digital resource that engages students in a four-stage research process. In the first stage, students read the research topic or question provided by the teacher and record their own thoughts; with copy-paste disabled, they write answers in their own words. In the second stage, they gather information from various sources — websites, books, encyclopaedias and AI systems — and assess its reliability against specific criteria. In the third stage, students analyse the information from different sources, compare the data, evaluate differences and write their own conclusions; disabling copy-paste here helps students process the information thoughtfully and describe it in their own words. In the final stage, the programme automatically combines everything the student filled in and generates a structured research report that can be printed or saved as a PDF. Digital Source Analyzer creates a learning environment where students do not merely receive information, but learn to understand, evaluate and use it, helping them become independent thinkers who make decisions based on analysed information and reasoned argument."
   },
   {
     "id": 22,
@@ -342,7 +452,12 @@ const projectsData = [
     "image": "ქეთევან_გაბლიშვილი_22.svg",
     "type": "assistant",
     "name_en": "Ketevan Gablishvili",
-    "title_en": "SMART Teacher’s AI Assistant"
+    "title_en": "SMART Teacher’s AI Assistant",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Patriarchate of Georgia St. John of Bolnisi School",
+    "audience_en": "For teachers of any subject and level, as well as homeroom teachers, special education teachers, school administrators and education specialists.",
+    "subjects_en": "The project is interdisciplinary and covers all school subjects. It is intended for teachers of any subject and level and covers modern pedagogy, using AI in education, assessment, differentiated and inclusive teaching, creating learning resources and developing student skills.",
+    "description_en": "“SMART Teacher’s Assistant” is an AI-powered universal helper for teachers of any subject and level. It helps with lesson planning, creating learning resources, assessment tools and differentiated activities, using AI technologies effectively, monitoring student progress, organising feedback and delivering teaching focused on 21st-century skills. Its goal is to save teachers’ time, improve teaching quality and support active, motivated, results-oriented student learning."
   },
   {
     "id": 23,
@@ -357,7 +472,12 @@ const projectsData = [
     "image": "ქეთევან_გაბლიშვილი_23.png",
     "type": "resource",
     "name_en": "Ketevan Gablishvili",
-    "title_en": "Homeroom Teacher’s Digital Resource Hub"
+    "title_en": "Homeroom Teacher’s Digital Resource Hub",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Patriarchate of Georgia St. John of Bolnisi School",
+    "audience_en": "The project is intended for homeroom teachers and educators in general education schools. Students and members of the school community can also use the resources.",
+    "subjects_en": "The project focuses directly on homeroom teachers’ work and covers the following areas within homeroom hours: Upbringing and Civic Education (developing empathy, bullying prevention, eco-citizenship and value formation); Personal and Social-Emotional Development (SEL) (student adaptation, goal-setting, self-reflection and design thinking); Digital Literacy and ICT (media literacy, online safety and digital hygiene); Communication Skills (discussion, reasoned expression of opinions and presentations).",
+    "description_en": "“Homeroom Teacher’s Digital Hub” is an innovative electronic resource bringing together ready-made 8-month homeroom hour lesson plans, templates and digital tools. It helps teachers (homeroom teachers) plan the learning process effectively, save time and apply modern methodology easily. It helps students develop social-emotional skills (SEL), empathy, digital literacy, goal-setting and eco-citizenship."
   },
   {
     "id": 24,
@@ -372,7 +492,12 @@ const projectsData = [
     "image": "თეა_მეფარიშვილი_24.svg",
     "type": "assistant",
     "name_en": "Tea Meparishvili",
-    "title_en": "Pixel Art Teacher"
+    "title_en": "Pixel Art Teacher",
+    "region_en": "Imereti",
+    "school_en": "Samtredia Public School No. 4",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "Teaches how to create pixel-art graphics and answers questions about creating graphic images."
   },
   {
     "id": 25,
@@ -387,7 +512,12 @@ const projectsData = [
     "image": "თეონა_ჭიტაძე_25.png",
     "type": "resource",
     "name_en": "Teona Chitadze",
-    "title_en": "A Website about Computer Devices"
+    "title_en": "A Website about Computer Devices",
+    "region_en": "Tbilisi",
+    "school_en": "Akaki Shanidze Tbilisi Public School No. 176",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "Helps students better understand how the components of a computer work."
   },
   {
     "id": 26,
@@ -402,7 +532,12 @@ const projectsData = [
     "image": "სოფიკო_შენგელია_26.png",
     "type": "lab",
     "name_en": "Sopiko Shengelia",
-    "title_en": "Algorithms Lab"
+    "title_en": "Algorithms Lab",
+    "region_en": "Imereti",
+    "school_en": "Samtredia Public School No. 9",
+    "audience_en": "For students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "“Algorithms Lab” is an interactive educational simulator for Grade 1–6 students, where children control a robot using visual blocks, complete age-appropriate logic tasks, collect points and receive a personal certificate at the end. Students learn to break a problem into steps and put commands in the right sequence. Through play, they master linear algorithms, loops and conditional statements (If-Else), independently find and fix bugs in their code, and build engagement in Computer Technology lessons through the points and certificate system."
   },
   {
     "id": 27,
@@ -417,7 +552,12 @@ const projectsData = [
     "image": "ლელა_ზუბაშვილი_27.png",
     "type": "quiz",
     "name_en": "Lela Zubashvili",
-    "title_en": "Regular and Irregular Verbs"
+    "title_en": "Regular and Irregular Verbs",
+    "region_en": "Shida Kartli",
+    "school_en": "Dimitri Kipiani Kviskheti Public School",
+    "audience_en": "For students",
+    "subjects_en": "English",
+    "description_en": "The aim of the project is to help students easily learn regular and irregular verb forms in English."
   },
   {
     "id": 28,
@@ -432,7 +572,12 @@ const projectsData = [
     "image": "ქეთევანი_მიქაძე_28.png",
     "type": "resource",
     "name_en": "Ketevani Mikadze",
-    "title_en": "Astrid Lindgren Week"
+    "title_en": "Astrid Lindgren Week",
+    "region_en": "Kvemo Kartli",
+    "school_en": "LLC Maarif International Schools in Georgia (Marneuli Campus)",
+    "audience_en": "For students",
+    "subjects_en": "Georgian Language",
+    "description_en": "This project helps students get to know Astrid Lindgren’s work and aims to spark their interest."
   },
   {
     "id": 29,
@@ -447,7 +592,12 @@ const projectsData = [
     "image": "ნანა_ფალიაშვილი_29.png",
     "type": "lab",
     "name_en": "Nana Paliashvili",
-    "title_en": "Rate of Chemical Reactions and Equilibrium"
+    "title_en": "Rate of Chemical Reactions and Equilibrium",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Zurab Begiashvili Kumisi Public School, Gardabani Municipality; Roman Zoidze Shulaveri Public School No. 1, Marneuli Municipality",
+    "audience_en": "For students and teachers",
+    "subjects_en": "Chemistry",
+    "description_en": "Both of my projects help students understand each topic in depth. Both are interactive, actively involving the student in deeply understanding and mastering the subject. Each project includes assignments that students can complete independently. For teachers, it serves as a resource to help explain the topic during class."
   },
   {
     "id": 30,
@@ -462,7 +612,12 @@ const projectsData = [
     "image": "ნანა_ფალიაშვილი_30.png",
     "type": "lab",
     "name_en": "Nana Paliashvili",
-    "title_en": "Chemical Bonds and the Structure of Substances"
+    "title_en": "Chemical Bonds and the Structure of Substances",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Zurab Begiashvili Kumisi Public School, Gardabani Municipality; Roman Zoidze Shulaveri Public School No. 1, Marneuli Municipality",
+    "audience_en": "For students and teachers",
+    "subjects_en": "Chemistry",
+    "description_en": "Both of my projects help students understand each topic in depth. Both are interactive, actively involving the student in deeply understanding and mastering the subject. Each project includes assignments that students can complete independently. For teachers, it serves as a resource to help explain the topic during class."
   },
   {
     "id": 31,
@@ -477,7 +632,12 @@ const projectsData = [
     "image": "თეა_მეფარიშვილი_24.svg",
     "type": "assistant",
     "name_en": "Teona Shubitidze",
-    "title_en": "Primary Teacher — AI Teacher’s Assistant"
+    "title_en": "Primary Teacher — AI Teacher’s Assistant",
+    "region_en": "Kvemo Kartli",
+    "school_en": "Marneuli “International Maarif Schools in Georgia”",
+    "audience_en": "For teachers",
+    "subjects_en": "Covers Georgian, Mathematics, Science and Me and Society",
+    "description_en": "My assistant will help me plan lessons and create engaging, creative resources, complex tasks, fun games and differentiated exercises across the four core subjects."
   },
   {
     "id": 32,
@@ -492,7 +652,12 @@ const projectsData = [
     "image": "მაია_ბაზღაძე_32.png",
     "type": "resource",
     "name_en": "Maia Bazghadze",
-    "title_en": "What Is a Domain?"
+    "title_en": "What Is a Domain?",
+    "region_en": "Tbilisi",
+    "school_en": "Zhiuli Shartava Tbilisi Public School No. 62; Tbilisi Public School No. 133",
+    "audience_en": "Computer Technology (ICT) • Grades 5–6 (10–12 years)",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "The project is an interactive educational resource on “What Is a Domain?”. Its aim is to introduce students to domain names, hosting, how websites work and the structure of internet addresses in an easy and fun way. The resource combines visual materials, practical interactive activities, games and a knowledge-check quiz. Students can experiment independently, create and check their own domain names, learn digital ethics and safety rules and earn a certificate. The project helps teachers vary their lessons, increase student engagement and develop digital skills."
   },
   {
     "id": 33,
@@ -507,7 +672,12 @@ const projectsData = [
     "image": "მაია_ბაზღაძე_33.png",
     "type": "resource",
     "name_en": "Maia Bazghadze",
-    "title_en": "What Is an Algorithm?"
+    "title_en": "What Is an Algorithm?",
+    "region_en": "Tbilisi",
+    "school_en": "Zhiuli Shartava Tbilisi Public School No. 62; Tbilisi Public School No. 133",
+    "audience_en": "This project can be used by both teachers and students",
+    "subjects_en": "Computer Technology (ICT)",
+    "description_en": "The project is an interactive digital learning resource “What Is an Algorithm?”, which introduces students to the concept, properties, types and flowcharts of algorithms through fun and practical activities. The resource includes visual examples, an animated simulator, educational games and knowledge-check quizzes. It helps students develop logical and algorithmic thinking, problem-solving and digital skills, while offering teachers a lesson plan and ready-made interactive activities that make the learning process more engaging, practical and student-centred."
   },
   {
     "id": 34,
@@ -522,7 +692,12 @@ const projectsData = [
     "image": "მაია_ბაზღაძე_34.png",
     "type": "resource",
     "name_en": "Maia Bazghadze",
-    "title_en": "What Is Pixel Art?"
+    "title_en": "What Is Pixel Art?",
+    "region_en": "Tbilisi",
+    "school_en": "Zhiuli Shartava Tbilisi Public School No. 62; Tbilisi Public School No. 133",
+    "audience_en": "The project is primarily intended for primary school students (Grades 1–4), as well as primary school and Computer Technology (ICT) teachers.",
+    "subjects_en": "Computer Technology (ICT) — studying pixels, digital images and graphic editors. Fine and Applied Arts — choosing colours, creating compositions and creative self-expression. Mathematics — grid orientation, geometric shapes, symmetry and spatial thinking. Foreign Language — students recognise and use English words and commands related to the exercise (e.g. “COPY”), name pattern elements and colours in English and follow simple language instructions when building a model on the grid.",
+    "description_en": "Pixel Art is a form of digital creativity where images are built out of coloured squares — pixels. The project integrates Computer Technology, Mathematics, Fine and Applied Arts and English. Students learn the principles of creating pixels, work with grids and coordinates, decode colour codes, create digital drawings and learn English computer terms. The resource develops logical, spatial and creative thinking, algorithmic skills and digital competence, while helping teachers plan and run integrated, practical lessons tailored to students’ age."
   },
   {
     "id": 35,
@@ -537,6 +712,11 @@ const projectsData = [
     "image": "ელისო_წერეთელი_35.png",
     "type": "quiz",
     "name_en": "Eliso Tsereteli",
-    "title_en": "WordQuest — Interactive Web App for English Vocabulary"
+    "title_en": "WordQuest — Interactive Web App for English Vocabulary",
+    "region_en": "Shida Kartli",
+    "school_en": "Akhaltsikhe Public School, Kaspi Municipality",
+    "audience_en": "The educational resource is intended for both students (to learn English vocabulary interactively and independently at CEFR levels A1–C1) and teachers — to use as a supporting digital resource in class.",
+    "subjects_en": "English",
+    "description_en": "For explaining and testing new vocabulary, as well as for homework. WordQuest is an interactive, adventure-style digital learning game (web app) designed for learning and consolidating English vocabulary. The project covers 5 language proficiency levels (CEFR A1 to C1), 5 themed quests and 50 target words with audio pronunciation and Georgian translations. The game integrates 4 types of interactive tasks (recognising word meaning, sentence completion, matching words to definitions and filling gaps in an adventure text), along with an XP points and badges system. The resource helps students independently expand their vocabulary and improve listening and reading skills in a fun interactive environment, while giving teachers a ready-made, modern digital tool for classroom use."
   }
 ];

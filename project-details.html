@@ -9,6 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="მასწავლებლების ციფრული რესურსები">
 <meta property="og:locale" content="ka_GE">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://teachers.geolab.edu.ge/project-details">
 <meta property="og:title" content="პროექტის დეტალები — მასწავლებლების ციფრული რესურსები">
 <meta property="og:description" content="ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები, ქვიზები და ვირტუალური ლაბორატორიები, რომლებიც მასწავლებლებმა ჯეოლაბის ვორქშოპზე შექმნეს.">
@@ -24,6 +25,10 @@
 <meta name="twitter:image" content="https://teachers.geolab.edu.ge/og-image.png">
 
 <link rel="canonical" href="https://teachers.geolab.edu.ge/project-details">
+<link rel="alternate" hreflang="ka" href="https://teachers.geolab.edu.ge/project-details">
+<link rel="alternate" hreflang="en" href="https://teachers.geolab.edu.ge/en/project-details">
+<link rel="alternate" hreflang="x-default" href="https://teachers.geolab.edu.ge/project-details">
+
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -82,10 +87,14 @@
     display: flex;
     gap: 4px;
     flex-wrap: wrap;
+    align-items: center;
     font-family: var(--sans);
     font-size: var(--fs-meta);
   }
   .bar nav a{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     padding: 10px 12px;
     color: var(--ink-soft);
     transition: background 0.15s ease, color 0.15s ease;
@@ -193,6 +202,12 @@
   .open-project-btn:hover{
     background: var(--accent-tint);
     color: var(--accent);
+  }
+  .app-lang-note{
+    margin: 10px 0 0;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--muted);
   }
 
   /* ---------- right column ---------- */
@@ -357,6 +372,7 @@
     <nav aria-label="ძირითადი ნავიგაცია">
       <a href="index.html#projects" aria-current="true">პროექტები</a>
       <a href="index.html#about">პროექტის შესახებ</a>
+      <a class="lang-switch" id="lang-switch" href="en/project-details.html" hreflang="en" lang="en" aria-label="ენის შეცვლა">EN</a>
     </nav>
   </div>
 </header>
@@ -367,19 +383,15 @@
 
 <footer>
   <div class="wrap">
-    <span>მასწავლებლების ციფრული რესურსები &copy; 2026</span>
+    <span>მასწავლებლების ციფრული რესურსები © 2026</span>
     <span>ჯეოლაბი</span>
   </div>
 </footer>
 
 <script src="projects-data.js"></script>
 <script>
-  const TYPE_LABELS = {
-    assistant: "ასისტენტი",
-    lab:       "ვირტუალური ლაბორატორია",
-    quiz:      "ქვიზი / თამაში",
-    resource:  "საგანმანათლებლო რესურსი"
-  };
+  const I18N = {"lang":"ka","otherLang":"en","base":"","homeHref":"index.html","backHref":"index.html#projects","switchBaseHref":"en/project-details.html","canonicalBase":"https://teachers.geolab.edu.ge/project-details","strings":{"type.assistant":"ასისტენტი","type.lab":"ვირტუალური ლაბორატორია","type.quiz":"ქვიზი / თამაში","type.resource":"საგანმანათლებლო რესურსი","details.open":"პროექტის გახსნა","details.region":"რეგიონი","details.school":"სკოლა","details.audience":"ვისთვის არის განკუთვნილი","details.subjects":"საგნები","details.description":"პროექტის აღწერა","details.back":"← ყველა პროექტი","details.app_language_note":"—","details.no_image":"გამოსახულება არ არის","details.no_description":"აღწერა არ არის მითითებული.","details.not_found_title":"პროექტი ვერ მოიძებნა","details.not_found_text":"მითითებული პროექტი არ არსებობს ან წაშლილია.","details.not_found_back":"← მთავარ გვერდზე დაბრუნება"}};
+  const t = key => I18N.strings[key] ?? key;
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"
@@ -393,33 +405,76 @@
   const idx = projectsData.findIndex(p => p.id === projectId);
   const project = idx >= 0 ? projectsData[idx] : null;
 
+  const switchEl = document.getElementById("lang-switch");
+  if (switchEl) {
+    if (project) switchEl.setAttribute("href", I18N.switchBaseHref + "?id=" + project.id);
+    switchEl.addEventListener("click", () => {
+      try { localStorage.setItem("gl_lang", I18N.otherLang); } catch (_) {}
+    });
+  }
+
   if (!project) {
     container.innerHTML = `
       <div class="not-found">
-        <h1>პროექტი ვერ მოიძებნა</h1>
-        <p>მითითებული პროექტი არ არსებობს ან წაშლილია.</p>
-        <a href="index.html" class="not-found-btn">← მთავარ გვერდზე დაბრუნება</a>
+        <h1>${esc(t("details.not_found_title"))}</h1>
+        <p>${esc(t("details.not_found_text"))}</p>
+        <a href="${esc(I18N.homeHref)}" class="not-found-btn">${esc(t("details.not_found_back"))}</a>
       </div>`;
   } else {
-    document.title = `${project.name} — ${project.title}`;
+    const isEn = I18N.lang === "en";
+    const field = (kaKey, enKey) => (isEn && project[enKey]) ? project[enKey] : project[kaKey];
+
+    const author = field("name", "name_en");
+    const title = field("title", "title_en");
+    const region = field("region", "region_en");
+    const school = field("school", "school_en");
+    const audience = field("audience", "audience_en");
+    const subjects = field("subjects", "subjects_en");
+    const description = field("description", "description_en");
+
+    const fullTitle = `${author} — ${title}`;
+    document.title = fullTitle;
+
+    const rawDesc = (description || "").trim();
+    const descSnippet = rawDesc.length > 155 ? rawDesc.slice(0, 152).trimEnd() + "..." : rawDesc;
+    const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.setAttribute("content", val); };
+    const setHref = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.setAttribute("href", val); };
+    if (descSnippet) {
+      setMeta('meta[name="description"]', descSnippet);
+      setMeta('meta[property="og:description"]', descSnippet);
+      setMeta('meta[name="twitter:description"]', descSnippet);
+    }
+    setMeta('meta[property="og:title"]', fullTitle);
+    setMeta('meta[name="twitter:title"]', fullTitle);
+    const q = "?id=" + project.id;
+    setMeta('meta[property="og:url"]', I18N.canonicalBase + q);
+    setHref('link[rel="canonical"]', I18N.canonicalBase + q);
+    setHref('link[rel="alternate"][hreflang="ka"]', "https://teachers.geolab.edu.ge/project-details" + q);
+    setHref('link[rel="alternate"][hreflang="en"]', "https://teachers.geolab.edu.ge/en/project-details" + q);
+    setHref('link[rel="alternate"][hreflang="x-default"]', "https://teachers.geolab.edu.ge/project-details" + q);
+
     const num = String(idx + 1).padStart(2, "0");
     const total = String(projectsData.length).padStart(2, "0");
-    const typeLabel = TYPE_LABELS[project.type] || TYPE_LABELS.resource;
+    const typeLabel = t("type." + (project.type || "resource"));
 
     const imageHTML = project.image
-      ? `<img src="${esc(project.image)}" alt="${esc(project.title)}">`
-      : `<span>გამოსახულება არ არის</span>`;
+      ? `<img src="${esc(I18N.base + project.image)}" alt="${esc(title)}">`
+      : `<span>${esc(t("details.no_image"))}</span>`;
 
     const factRows = [
-      project.region   ? ["რეგიონი", project.region] : null,
-      project.school   ? ["სკოლა", project.school] : null,
-      ["ვისთვის არის განკუთვნილი", project.audience || "—"],
-      ["საგნები", project.subjects || "—"]
+      region   ? [t("details.region"), region] : null,
+      school   ? [t("details.school"), school] : null,
+      [t("details.audience"), audience || "—"],
+      [t("details.subjects"), subjects || "—"]
     ].filter(Boolean);
+
+    const appLangNoteHTML = isEn
+      ? `<p class="app-lang-note">${esc(t("details.app_language_note"))}</p>`
+      : "";
 
     container.innerHTML = `
       <div class="crumb-row">
-        <a href="index.html" class="back-link">← <span>ყველა პროექტი</span></a>
+        <a href="${esc(I18N.backHref)}" class="back-link"><span>${esc(t("details.back"))}</span></a>
         <span class="detail-num">${num} / ${total}</span>
       </div>
 
@@ -429,22 +484,23 @@
             ${imageHTML}
           </div>
           <a href="${esc(safeHref(project.project_link))}" target="_blank" rel="noopener noreferrer" class="open-project-btn">
-            პროექტის გახსნა →
+            ${esc(t("details.open"))} →
           </a>
+          ${appLangNoteHTML}
         </div>
 
         <div class="detail-right">
           <div class="detail-type">${esc(typeLabel)}</div>
-          <h1 class="detail-name">${esc(project.name)}</h1>
-          <p class="detail-title">${esc(project.title)}</p>
+          <h1 class="detail-name">${esc(author)}</h1>
+          <p class="detail-title">${esc(title)}</p>
 
           <dl class="detail-facts">
             ${factRows.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}
           </dl>
 
           <section class="description-section">
-            <h2 class="description-heading">პროექტის აღწერა</h2>
-            <div class="description-text">${esc(project.description || "აღწერა არ არის მითითებული.")}</div>
+            <h2 class="description-heading">${esc(t("details.description"))}</h2>
+            <div class="description-text">${esc(description || t("details.no_description"))}</div>
           </section>
         </div>
       </div>`;
