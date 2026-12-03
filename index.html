@@ -9,6 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="მასწავლებლების ციფრული რესურსები">
 <meta property="og:locale" content="ka_GE">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://teachers.geolab.edu.ge/">
 <meta property="og:title" content="მასწავლებლების ციფრული რესურსები — ჯეოლაბი">
 <meta property="og:description" content="ხელოვნურ ინტელექტზე დაფუძნებული ასისტენტები, ქვიზები და ვირტუალური ლაბორატორიები, რომლებიც მასწავლებლებმა ჯეოლაბის ვორქშოპზე შექმნეს.">
@@ -24,6 +25,10 @@
 <meta name="twitter:image" content="https://teachers.geolab.edu.ge/og-image.png">
 
 <link rel="canonical" href="https://teachers.geolab.edu.ge/">
+<link rel="alternate" hreflang="ka" href="https://teachers.geolab.edu.ge/">
+<link rel="alternate" hreflang="en" href="https://teachers.geolab.edu.ge/en/">
+<link rel="alternate" hreflang="x-default" href="https://teachers.geolab.edu.ge/">
+
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,10 +85,14 @@
     display: flex;
     gap: 4px;
     flex-wrap: wrap;
+    align-items: center;
     font-family: var(--sans);
     font-size: var(--fs-meta);
   }
   .bar nav a{
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     padding: 10px 12px;
     color: var(--ink-soft);
     transition: background 0.15s ease, color 0.15s ease;
@@ -185,6 +194,15 @@
     gap: 12px;
     flex-wrap: wrap;
     margin: 22px 0 44px;
+  }
+  .controls--has-note{
+    margin-bottom: 14px;
+  }
+  .app-lang-note{
+    margin: 0 0 36px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--muted);
   }
   .chips, .views{
     display: flex;
@@ -405,6 +423,7 @@
     <nav aria-label="ძირითადი ნავიგაცია">
       <a href="#projects" aria-current="true">პროექტები</a>
       <a href="#about">პროექტის შესახებ</a>
+      <a class="lang-switch" id="lang-switch" href="en/" hreflang="en" lang="en" aria-label="ენის შეცვლა">EN</a>
     </nav>
   </div>
 </header>
@@ -446,8 +465,8 @@
         </g>
       </svg>
       <dl class="facts rise r5">
-        <div><dt>პროექტები</dt><dd id="f-projects"></dd></div>
-        <div><dt>მასწავლებლები</dt><dd id="f-teachers"></dd></div>
+        <div><dt>პროექტები</dt><dd id="f-projects">36</dd></div>
+        <div><dt>მასწავლებლები</dt><dd id="f-teachers">29</dd></div>
         <div><dt>ორგანიზატორი</dt><dd>ჯეოლაბი</dd></div>
         <div><dt>წელი</dt><dd>2026</dd></div>
       </dl>
@@ -466,6 +485,7 @@
         <button type="button" class="chip" data-view="list" aria-pressed="false">სია</button>
       </div>
     </div>
+    
     <div class="grid" id="grid"></div>
     <div id="list" hidden></div>
   </section>
@@ -483,18 +503,29 @@
 
 <footer>
   <div class="wrap">
-    <span>მასწავლებლების ციფრული რესურსები &copy; 2026</span>
+    <span>მასწავლებლების ციფრული რესურსები © 2026</span>
     <span>ჯეოლაბი</span>
   </div>
 </footer>
 
 <script src="projects-data.js"></script>
 <script>
+  const I18N = {"lang":"ka","otherLang":"en","base":"","switchBaseHref":"en/","strings":{"projects.showing":"ნაჩვენებია {shown} / {total}","projects.open":"გახსნა →","filter.all":"ყველა","filter.assistant":"ასისტენტები","filter.lab":"ლაბორატორიები","filter.quiz":"ქვიზები და თამაშები","filter.resource":"რესურსები","type.assistant":"ასისტენტი","type.lab":"ვირტუალური ლაბორატორია","type.quiz":"ქვიზი / თამაში","type.resource":"საგანმანათლებლო რესურსი"}};
+
+  const t = (key, vars = {}) => {
+    const str = I18N.strings[key];
+    if (str == null) {
+      if (typeof console !== "undefined") console.warn("Missing i18n key:", key);
+      return key;
+    }
+    return str.replace(/\{(\w+)\}/g, (_, k) => (vars[k] != null ? String(vars[k]) : ""));
+  };
+
   const TYPES = {
-    assistant: { label: "ასისტენტი",               filter: "ასისტენტები" },
-    lab:       { label: "ვირტუალური ლაბორატორია",  filter: "ლაბორატორიები" },
-    quiz:      { label: "ქვიზი / თამაში",           filter: "ქვიზები და თამაშები" },
-    resource:  { label: "საგანმანათლებლო რესურსი", filter: "რესურსები" }
+    assistant: { label: t("type.assistant"), filter: t("filter.assistant") },
+    lab:       { label: t("type.lab"),       filter: t("filter.lab") },
+    quiz:      { label: t("type.quiz"),      filter: t("filter.quiz") },
+    resource:  { label: t("type.resource"),  filter: t("filter.resource") }
   };
 
   const GLYPH = {
@@ -506,44 +537,63 @@
 
   const projects = projectsData.map((p, index) => ({
     ...p,
+    displayTitle: (I18N.lang === "en" && p.title_en) ? p.title_en : p.title,
+    displayAuthor: (I18N.lang === "en" && p.name_en) ? p.name_en : p.name,
     type: TYPES[p.type] ? p.type : "resource",
     num: String(index + 1).padStart(2, "0"),
-    href: "project-details.html?id=" + p.id
+    href: I18N.base + "project-details.html?id=" + p.id
   }));
 
   const esc = s => String(s).replace(/[&<>"]/g, c => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;"
   }[c]));
 
-  const svg = t => `<svg class="g" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${GLYPH[t]}</svg>`;
+  const svg = tKey => `<svg class="g" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">${GLYPH[tKey]}</svg>`;
 
-  let filter = "all";
-  let view = "grid";
+  const urlParams = new URLSearchParams(window.location.search);
+  const reqFilter = urlParams.get("filter");
+  const reqView = urlParams.get("view");
+  let filter = (reqFilter === "all" || TYPES[reqFilter]) ? reqFilter : "all";
+  let view = (reqView === "list" || reqView === "grid") ? reqView : "grid";
 
   document.getElementById("f-projects").textContent = projects.length;
   document.getElementById("f-teachers").textContent = new Set(projects.map(p => p.name)).size;
 
+  function syncStateUI(){
+    document.querySelectorAll("[data-view]").forEach(b => {
+      b.setAttribute("aria-pressed", String(b.dataset.view === view));
+    });
+    const switchEl = document.getElementById("lang-switch");
+    if (switchEl) {
+      const qs = new URLSearchParams();
+      if (filter !== "all") qs.set("filter", filter);
+      if (view !== "grid") qs.set("view", view);
+      const q = qs.toString();
+      switchEl.setAttribute("href", I18N.switchBaseHref + (q ? "?" + q : ""));
+    }
+  }
+
   function renderChips(){
     const opts = [
-      ["all", "ყველა", projects.length],
+      ["all", t("filter.all"), projects.length],
       ...Object.entries(TYPES).map(([k, v]) => [k, v.filter, projects.filter(p => p.type === k).length])
     ];
     document.getElementById("chips").innerHTML = opts.map(([k, l, c]) =>
-      `<button type="button" class="chip" data-filter="${k}" aria-pressed="${k === filter}">${l}<span class="n">${c}</span></button>`
+      `<button type="button" class="chip" data-filter="${k}" aria-pressed="${k === filter}">${esc(l)}<span class="n">${c}</span></button>`
     ).join("");
   }
 
   function render(){
     const items = filter === "all" ? projects : projects.filter(p => p.type === filter);
-    document.getElementById("count").textContent = `ნაჩვენებია ${items.length} / ${projects.length}`;
+    document.getElementById("count").textContent = t("projects.showing", { shown: items.length, total: projects.length });
 
     document.getElementById("grid").innerHTML = items.map(p => `
       <a class="card reveal" href="${p.href}" target="_blank" rel="noopener noreferrer">
         <div class="cover"><span class="num">${p.num}</span>${svg(p.type)}</div>
-        <span class="type">${TYPES[p.type].label}</span>
-        <span class="title">${esc(p.title)}</span>
-        <span class="author">${esc(p.name)}</span>
-        <span class="open">გახსნა →</span>
+        <span class="type">${esc(TYPES[p.type].label)}</span>
+        <span class="title">${esc(p.displayTitle)}</span>
+        <span class="author">${esc(p.displayAuthor)}</span>
+        <span class="open">${esc(t("projects.open"))}</span>
       </a>`).join("");
 
     document.getElementById("list").innerHTML = Object.entries(TYPES)
@@ -552,12 +602,12 @@
         const g = projects.filter(p => p.type === k);
         return `
           <div class="group">
-            <div class="group-head"><h3>${v.filter}</h3><span class="count">${g.length}</span></div>
+            <div class="group-head"><h3>${esc(v.filter)}</h3><span class="count">${g.length}</span></div>
             ${g.map(p => `
               <a class="row reveal" href="${p.href}" target="_blank" rel="noopener noreferrer">
                 <span class="num">${p.num}</span>
-                <span class="title">${esc(p.title)}</span>
-                <span class="author">${esc(p.name)}</span>
+                <span class="title">${esc(p.displayTitle)}</span>
+                <span class="author">${esc(p.displayAuthor)}</span>
                 <span class="arr" aria-hidden="true">→</span>
               </a>`).join("")}
           </div>`;
@@ -565,6 +615,7 @@
 
     document.getElementById("grid").hidden = view !== "grid";
     document.getElementById("list").hidden = view !== "list";
+    syncStateUI();
     window.glRevealScan && window.glRevealScan();
   }
 
@@ -582,12 +633,17 @@
     const v = e.target.closest("[data-view]");
     if (v) {
       view = v.dataset.view;
-      document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", String(b === v)));
       render();
       return;
     }
 
-    const navLink = e.target.closest("header nav a");
+    const switchEl = e.target.closest("#lang-switch");
+    if (switchEl) {
+      try { localStorage.setItem("gl_lang", I18N.otherLang); } catch (_) {}
+      return;
+    }
+
+    const navLink = e.target.closest("header nav a:not(#lang-switch)");
     if (navLink) {
       document.querySelectorAll("header nav a").forEach(a => a.removeAttribute("aria-current"));
       navLink.setAttribute("aria-current", "true");
