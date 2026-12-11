@@ -718,5 +718,25 @@ const projectsData = [
     "audience_en": "The educational resource is intended for both students (to learn English vocabulary interactively and independently at CEFR levels A1–C1) and teachers — to use as a supporting digital resource in class.",
     "subjects_en": "English",
     "description_en": "For explaining and testing new vocabulary, as well as for homework. WordQuest is an interactive, adventure-style digital learning game (web app) designed for learning and consolidating English vocabulary. The project covers 5 language proficiency levels (CEFR A1 to C1), 5 themed quests and 50 target words with audio pronunciation and Georgian translations. The game integrates 4 types of interactive tasks (recognising word meaning, sentence completion, matching words to definitions and filling gaps in an adventure text), along with an XP points and badges system. The resource helps students independently expand their vocabulary and improve listening and reading skills in a fun interactive environment, while giving teachers a ready-made, modern digital tool for classroom use."
+  },
+  {
+    "id": 36,
+    "name": "თეა მეფარიშვილი",
+    "region": "იმერეთი",
+    "school": "ქალაქ სამტრედიის N4საჯარო სკოლა",
+    "title": "ArtPixel — აკადემია და ციფრული მუზეუმი",
+    "audience": "მოსწავლეებისა და ხელოვნებით დაინტერესებული მომხმარებლებისთვის",
+    "subjects": "კომპიუტერული ტექნოლოგიები, სახვითი და გამოყენებითი ხელოვნება",
+    "description": "ციფრული ხელოვნების ინტერაქციული საგანმანათლებლო პლატფორმა ArtPixel თეა მეფარიშვილის მიერ შექმნილი საგანმანათლებლო ვებპლატფორმაა, რომელიც აერთიანებს ციფრული ხელოვნების სწავლებას, შემოქმედებით პრაქტიკას, პიქსელ-არტის (Pixel Art) ტექნოლოგიასა და ციფრული მუზეუმის კონცეფციას. პლატფორმის მიზანია, მოსწავლეებსა და ხელოვნებით დაინტერესებულ მომხმარებლებს განუვითაროს ციფრული შემოქმედების, ვიზუალური აზროვნების, ფერთა აღქმისა და ტექნოლოგიების პრაქტიკული გამოყენების უნარები. ArtPixel მომხმარებლებს სთავაზობს ხუთეტაპიან სასწავლო კურსს, ინტერაქციულ სახატავ სტუდიას, მსოფლიო ხელოვნების ცნობილი ნიმუშების პიქსელურ მაკეტებსა და საკუთარი შემოქმედებითი ნამუშევრების შექმნის შესაძლებლობას. მომხმარებელს შეუძლია საკუთარი ხედვით გააფერადოს ისეთი ცნობილი შედევრების მაკეტები, როგორებიცაა „მონა ლიზა“, „ვარსკვლავებიანი ღამე“ და „დიდი ტალღა“. პლატფორმის ერთ-ერთი გამორჩეული მიმართულებაა ციფრული მუზეუმი და საერთო ბიბლიოთეკა, სადაც შესაძლებელია ნამუშევრების გამოქვეყნება, ავტორის მითითება და საკუთარი იდეის, შემოქმედებითი ჩანაფიქრისა და გამოყენებული ფერების შესახებ ანოტაციის დამატება. ასევე გათვალისწინებულია ცოდნის შემაჯამებელი ქვიზი და სახელობითი ციფრული სერტიფიკატის მიღების შესაძლებლობა. ArtPixel აერთიანებს ხელოვნებას, ტექნოლოგიებსა და განათლებას ერთ ინტერაქციულ სივრცეში, სადაც მოსწავლე მხოლოდ ციფრული ინსტრუმენტების მომხმარებელი კი არ არის, არამედ საკუთარი ნამუშევრების შემქმნელი, ავტორი და ციფრული მუზეუმის აქტიური მონაწილე. პლატფორმა ხელს უწყობს შემოქმედებითი თავისუფლების, ციფრული წიგნიერებისა და კულტურული მემკვიდრეობის თანამედროვე ტექნოლოგიებით გააზრების განვითარებას.",
+    "project_link": "https://educatorstechnology7-cloud.github.io/ArtPixel./",
+    "image": "თეა_მეფარიშვილი_36.png",
+    "type": "resource",
+    "name_en": "Tea Meparishvili",
+    "title_en": "ArtPixel — Academy and Digital Museum",
+    "region_en": "Imereti",
+    "school_en": "Samtredia Public School No. 4",
+    "audience_en": "For students and users interested in art",
+    "subjects_en": "Computer Technology (ICT), Fine and Applied Arts",
+    "description_en": "ArtPixel is an educational web platform created by Tea Meparishvili that brings together digital art education, creative practice, pixel-art technology and the concept of a digital museum. The platform aims to develop digital creativity, visual thinking, colour perception and practical technology skills among students and users interested in art. ArtPixel offers a five-stage learning course, an interactive drawing studio, pixel templates of famous works of world art and the opportunity to create original artworks. Users can colour templates of famous masterpieces such as the Mona Lisa, The Starry Night and The Great Wave in their own style. One of the platform’s distinctive features is the digital museum and shared library, where users can publish their works, credit the author and add annotations about their idea, creative concept and chosen colours. It also includes a summary knowledge quiz and the opportunity to earn a personalised digital certificate. ArtPixel unites art, technology and education in a single interactive space where the student is not merely a consumer of digital tools, but a creator of their own works, an author and an active participant in the digital museum. The platform encourages creative freedom, digital literacy and reflecting on cultural heritage through modern technology."
   }
 ];
