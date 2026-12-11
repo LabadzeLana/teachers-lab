@@ -4,11 +4,11 @@ Project context for coding agents (Antigravity, Claude Code, Cursor and others).
 
 ## What this project is
 
-**მასწავლებლების ციფრული რესურსები / Teachers' Digital Resources** (https://teachers.geolab.edu.ge) is a public showcase of 36 AI-based learning resources: assistants, quizzes, virtual labs and learning resources. 29 school teachers in Georgia built them during GeoLab's workshop „ხელოვნური ინტელექტის გამოყენების ხელოვნება“ ("The Art of Using Artificial Intelligence"), 2026.
+**მასწავლებლების ციფრული რესურსები / Teachers' Digital Resources** (https://teachers.geolab.edu.ge) is a public showcase of 37 AI-based learning resources: assistants, quizzes, virtual labs and learning resources. 29 school teachers in Georgia built them during GeoLab's workshop „ხელოვნური ინტელექტის გამოყენების ხელოვნება“ ("The Art of Using Artificial Intelligence"), 2026.
 
 **Pages**
 - `/` — home: hero, facts, project grid/list with type filter, about, footer.
-- `/project-details?id=N` (N = 0–35) — one template filled from project data. Fields:
+- `/project-details?id=N` (N = 0–36) — one template filled from project data. Fields:
   - cover;
   - author;
   - title;
@@ -29,7 +29,7 @@ Project context for coding agents (Antigravity, Claude Code, Cursor and others).
 - Stack: Static HTML/CSS/JS hosted on Vercel (`vercel.json` with `cleanUrls: true` and CSP headers); zero npm dependencies.
 - Dev server: `python3 -m http.server 8000` (always use a local server; never open pages via `file://`, because `/en/` and query-string routes break)
 - Build: `node build.mjs` (validates `i18n/ka.json` vs `i18n/en.json` keys and `projects-data.js` bilingual fields, and generates `index.html`, `project-details.html`, `en/index.html`, `en/project-details.html` from `template.html` and `details-template.html`)
-- Project data: `projects-data.js` (`const projectsData = [...]`, 36 entries with `id: 0..35`, `type`, Georgian fields, and `*_en` fields)
+- Project data: `projects-data.js` (`const projectsData = [...]`, 37 entries with `id: 0..36`, `type`, Georgian fields, and `*_en` fields)
 - i18n strings: `i18n/ka.json` and `i18n/en.json`
 - Design handoff materials: `geolab-teachers-redesign/`, `geolab-teachers-motion/`, `geolab-teachers-og/`, `design/i18n-inner/REVIEW.md`
 
